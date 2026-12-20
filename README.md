@@ -35,7 +35,7 @@ After testing and reviewing the diff, commit the intended files and push to `ori
 EXPECTED_COMMIT="$(git rev-parse HEAD)" node scripts/check-deploy.mjs
 ```
 
-Netlify supplies `COMMIT_REF` at build time. The shared layout exposes this public SHA as `build-revision`. The check waits up to five minutes for that revision on the development homepage. It checks every generated HTML page for that SHA and the noindex meta tag, every generated response for the noindex header, and robots.txt for crawl access. Check the changed page or interaction on the live site too. Return its link and the commit link. A successful push alone does not verify deployment.
+Netlify supplies `COMMIT_REF` at build time. The shared layout exposes this public SHA as `build-revision`. The check waits up to five minutes for that revision on the development homepage. It checks every generated HTML page for that SHA and the noindex meta tag, every generated response for the noindex header, and robots.txt for crawl access. The [GitHub Actions verification workflow](https://github.com/bubblegoreproductions/Trufabricator-Construction/actions/workflows/verify-development.yml) runs this check on every push to main. If the revision has not appeared after one minute, the checker also reports indexing results for the currently served site. These interim results do not count as a successful release. Check the changed page or interaction on the live site too. Return its link and the commit link. A successful push alone does not verify deployment.
 
 ## Original snapshot and recovery
 
