@@ -1,6 +1,8 @@
-# Trufabricator Construction · Version 1.0
+# Trufabricator Construction · Project handoff
 
-Public design draft for review. The source branch is `main` and the first review snapshot is tagged `v1.0`. The existing website, registration and DNS stay in place. Netlify deployment is deferred to the owner’s separate integration.
+[Active development website](https://trufabricator-website.netlify.app/) · Netlify project `trufabricator-website`
+
+The owner connected this public GitHub repository to Netlify. Pushing to `main` automatically republishes the development site. Keep Squarespace, domain registration, renewal and DNS untouched until explicit migration approval. See [AGENTS.md](AGENTS.md) for standing instructions.
 
 ## Run and check
 
@@ -25,7 +27,19 @@ Run `npm run test:browser` in another terminal while preview is running. Set `CH
 
 Use Git-based Netlify builds from the repository root so Netlify reads `netlify.toml`. It sets Node 24, runs the build and static tests, publishes `dist` and applies `X-Robots-Tag: noindex` on `/*`. The HTML layout includes a robots noindex tag on every page. Keep `public/robots.txt` open to crawlers so they can read these directives. **Keep both noindex directives in every draft deployment until the owner explicitly approves production migration.** Noindex leaves the draft publicly readable. Do not connect the draft to Search Console or a Business Profile.
 
-After the separate deployment, build the same commit locally and run `node scripts/check-deploy.mjs https://YOUR-DRAFT.netlify.app` against the actual Netlify URL. It requests every generated page and asset, checks the header, inspects page markup and checks robots.txt. Repeat for subsequent draft deployments. Live headers remain unverified until this check runs. Recover the first draft by building tag `v1.0` or restoring its verified Netlify deploy when available.
+## Publish and verify an authorized edit
+
+After testing and reviewing the diff, commit the intended files and push to `origin main`. Confirm the remote SHA with `git ls-remote origin refs/heads/main`. From the same built checkout, run the following.
+
+```sh
+EXPECTED_COMMIT="$(git rev-parse HEAD)" node scripts/check-deploy.mjs
+```
+
+Netlify supplies `COMMIT_REF` at build time. The shared layout exposes this public SHA as `build-revision`. The check waits up to five minutes for that revision on the development homepage. It checks every generated HTML page for that SHA and the noindex meta tag, every generated response for the noindex header, and robots.txt for crawl access. Check the changed page or interaction on the live site too. Return its link and the commit link. A successful push alone does not verify deployment.
+
+## Original snapshot and recovery
+
+The original [Version 1.0 tag](https://github.com/bubblegoreproductions/Trufabricator-Construction/tree/v1.0) points to [875e2e1](https://github.com/bubblegoreproductions/Trufabricator-Construction/commit/875e2e198ea0a89c06d7b1b8daca0ca5c8bd3b0d). Check it with `git rev-parse 'v1.0^{commit}'`. For offline recovery, extract `git archive v1.0` into a new empty directory and run the local setup there. The original predates the revision marker. For an authorized rollback, restore the affected files in a new tested commit, preserving the safeguards and the tag. Never rewrite shared history.
 
 ## Editing guide
 
@@ -39,4 +53,4 @@ After the separate deployment, build the same commit locally and run `node scrip
 
 The empty repository had no prior revision. This first draft adapts the supplied inventory and links to the existing archive. It is not a complete Squarespace backup or migration. Original site retrieval was blocked. The original wordmark, licensed title face, photos, project credits, full archive, legacy redirects and live contact workflow still need review. The three project studies refer to field notes and make no claim of completed company contracts. Verify scope, geography, credentials and preferred contact details before launch.
 
-Local checks passed on the static build, including HTML metadata, internal links, assets, both inquiry flows, validation, editing, navigation and drawing controls. Chromium viewport checks covered 320, 390, 768, 1024 and 1440 pixels. Physical devices, live Netlify responses, external destinations and inbox delivery remain untested.
+Local checks passed on the static build, including HTML metadata, internal links, assets, both inquiry flows, validation, editing, navigation and drawing controls. Chromium viewport checks covered 320, 390, 768, 1024 and 1440 pixels. Physical devices, external destinations and inbox delivery remain untested. Verify the current Netlify deployment on each update.
