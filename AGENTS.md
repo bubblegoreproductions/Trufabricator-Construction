@@ -5,6 +5,23 @@ https://trufabricator-website.netlify.app/ (Netlify project `trufabricator-websi
 The owner connected the public GitHub repository to Netlify. A push to `main`
 republishes this development site. Do not create a new site or manually deploy.
 
+## Permanent creative direction
+
+- The existing Squarespace site is the design reference. Use the supplied
+  Squarespace reconstruction as the V2.0 starting point. V1.0 is an experiment
+  retained for recovery. Do not carry its illustrations, replacement mark or
+  typography into V2.0. Revisit individual V1 ideas only after baseline review.
+- Preserve the owner's photographs, authorship, credits, captions, image
+  placements, gallery groupings, order and controls. Retain the original
+  wordmark, typographic character and artistic intent.
+- Never create construction photographs or illustrations without explicit
+  approval. Never replace a missing asset with generated imagery. Record gaps
+  and request the actual source if necessary.
+- For V2.0, compare the supplied index.html and galleries with the local build
+  on desktop and mobile. Reconcile the inventory in README.md, report deviations
+  and keep changes incremental. Preserve text, navigation and styling before
+  undertaking later phases. Keep source archives and private masters out of Git.
+
 ## For every authorized website edit
 
 1. Inspect the working tree and remote `main`. Preserve other work and start from

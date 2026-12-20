@@ -4,6 +4,50 @@
 
 The owner connected this public GitHub repository to Netlify. Pushing to `main` automatically republishes the development site. Keep Squarespace, domain registration, renewal and DNS untouched until explicit migration approval. See [AGENTS.md](AGENTS.md) for standing instructions.
 
+## Design reference and milestones
+
+The owner’s existing Squarespace website is the design reference. Preserve the
+photography, authorship, wordmark, typographic character and artistic sensibility.
+Use the original gallery groupings, image sequence, captions and controls.
+Never substitute generated imagery for missing assets. Creating any construction
+photograph or illustration requires explicit approval.
+
+| Version | Scope |
+| --- | --- |
+| V1.0 | Preserve the experimental Codex design at the existing tag. |
+| V2.0 | Reproduce the supplied Squarespace site faithfully. |
+| V2.1 | Simplify excessive text. |
+| V2.2 | Refine navigation and visual hierarchy. |
+| V2.3 | Add verified credentials and authorized certification badges. |
+| V2.4 | Introduce the owner’s photographic opening reel. |
+| V3.0 | Consider the marketing agent and advanced functionality. |
+
+Later milestones are a roadmap. Review the baseline before borrowing selected
+V1 features or beginning later changes.
+
+### V2.0 baseline review pending
+
+The owner supplied `Trufabricator-Squarespace-Baseline.zip`. Its contents have
+not yet been inspected in this workspace. These are the reported counts to
+reconcile, not a completed audit.
+
+| Check | Expected |
+| --- | ---: |
+| Page and archive views | 90 |
+| Distinct image files | 676 |
+| Image placements, including reuse | 713 |
+| Gallery instances | 20 |
+
+1. Preserve the ZIP outside the public checkout. Inspect and extract a working
+   copy, then open its root `index.html` locally. Compare desktop and phone views.
+2. Record each route, local asset, placement and ordered gallery membership.
+   Test gallery controls, links and navigation. Check typography and spacing.
+   Record missing originals, font permissions, video embeds and dependencies
+   on Squarespace. Keep live forms and third-party submissions disabled.
+3. Use only approved web assets in the development build. Keep the existing
+   deployment safeguards and verify both noindex directives. Record actual
+   coverage, differences and outstanding issues before calling the build V2.0.
+
 ## Run and check
 
 Use Node 24 and npm from the repository root.
@@ -41,15 +85,15 @@ Netlify supplies `COMMIT_REF` at build time. The shared layout exposes this publ
 
 The original [Version 1.0 tag](https://github.com/bubblegoreproductions/Trufabricator-Construction/tree/v1.0) points to [875e2e1](https://github.com/bubblegoreproductions/Trufabricator-Construction/commit/875e2e198ea0a89c06d7b1b8daca0ca5c8bd3b0d). Check it with `git rev-parse 'v1.0^{commit}'`. For offline recovery, extract `git archive v1.0` into a new empty directory and run the local setup there. The original predates the revision marker. For an authorized rollback, restore the affected files in a new tested commit, preserving the safeguards and the tag. Never rewrite shared history.
 
-## Editing guide
+## Current experimental implementation
 
 - Shared business details, navigation, inquiry destinations, artwork descriptions and project summaries live in `src/content.ts`.
 - Edit the header, footer and search directive in `src/components/Layout.astro`. Shared typography and layout are in `src/styles/site.css`.
 - The home page is `src/pages/index.astro`. See `src/pages/framing.astro` and `src/pages/jobs/[slug].astro` for service and project layouts. Project cards and detail pages use the same records.
-- Drawings are original illustrative studies in `public/`. Replace an image by updating its record and corresponding WebP file. Check the alt text and review the mobile and desktop crops. The temporary mark and locally served Anton, DM Sans and IBM Plex Mono typography await comparison with the existing identity.
+- The experimental drawings in `public/`, temporary mark, Anton, DM Sans and IBM Plex Mono belong to V1 only. Do not reuse them as substitutes for the original identity or photography.
 - `src/pages/contact-1.astro` handles both inquiry paths in memory. Only the inquiry type enters the URL. No uploads, email delivery, analytics or form processing are configured. Keep submissions disabled pending separate approval.
 
-## Review status
+## V1 review status
 
 The empty repository had no prior revision. This first draft adapts the supplied inventory and links to the existing archive. It is not a complete Squarespace backup or migration. Original site retrieval was blocked. The original wordmark, licensed title face, photos, project credits, full archive, legacy redirects and live contact workflow still need review. The three project studies refer to field notes and make no claim of completed company contracts. Verify scope, geography, credentials and preferred contact details before launch.
 
