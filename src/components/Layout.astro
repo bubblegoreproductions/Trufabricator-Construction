@@ -1,0 +1,110 @@
+---
+import "../styles/site.css";
+import { company, nav, plans, quote } from "../content";
+import Arrow from "./Arrow.astro";
+const { title, description } = Astro.props;
+const home = Astro.url.pathname === "/";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content={description} />
+    <title>{title} | {company.name}</title>
+    <link rel="icon" href="/mark.svg" />
+  </head>
+  <body>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/">
+          <img src="/mark.svg" alt="" width="52" height="48" />
+          <span>
+            Trufabricator <small>Construction</small>
+          </span>
+        </a>
+        <nav id="nav" aria-label="Main">
+          {nav.map(([label, url]) => (
+            <a
+              href={url}
+              aria-current={Astro.url.pathname === url ? "page" : undefined}
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
+        <a href="/contact-1/" class="btn dark">
+          Contact <Arrow up />
+        </a>
+        <button
+          id="toggle"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+    <main id="main" class:list={[{ home }]}>
+      <slot />
+    </main>
+    <footer>
+      <div class="wrap">
+        {Astro.url.pathname !== "/contact-1/" && (
+          <div class="cta">
+            <h2>Have a project in mind?</h2>
+            <div class="actions">
+              <a class="btn" href={plans.href}>
+                {plans.label}
+                <Arrow up />
+              </a>
+              <a class="text" href={quote.href}>
+                {quote.label} <Arrow up />
+              </a>
+            </div>
+          </div>
+        )}
+        <div class="bottom">
+          <a href="/">
+            {company.name} · {company.city}
+          </a>
+          <div>
+            <a href="/about/">About</a>
+            <a href={company.archive + "/links"}>Field Notes ↗</a>
+            <a href={company.archive + "/magazine-1"}>Magazine ↗</a>
+            <a href={company.archive + "/gallery"}>Archive ↗</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const button = document.querySelector<HTMLButtonElement>("#toggle")!;
+      const nav = document.querySelector("#nav")!;
+      function setMenu(open: boolean) {
+        nav.classList.toggle("open", open);
+        button.setAttribute("aria-expanded", String(open));
+      }
+      button.onclick = () => {
+        const open = !nav.classList.contains("open");
+        setMenu(open);
+        if (open) nav.querySelector("a")?.focus();
+      };
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && nav.classList.contains("open")) {
+          setMenu(false);
+          button.focus();
+        }
+      });
+      document.addEventListener("focusin", (e) => {
+        if (!(e.target as Element).closest("header")) setMenu(false);
+      });
+    </script>
+  </body>
+</html>

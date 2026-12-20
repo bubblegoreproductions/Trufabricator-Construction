@@ -1,0 +1,26 @@
+---
+import Layout from "../../components/Layout.astro";
+import Projects from "../../components/Projects.astro";
+import { company } from "../../content";
+---
+
+<Layout
+  title="Projects"
+  description="Field notes on residential framing, decks and small structures in Washington."
+>
+  <section class="wrap section">
+    <div class="mono location">From the field</div>
+    <h1>Selected projects</h1>
+    <p class="lead">
+      Explore the framing questions behind three selections from my field notes.
+      Drawings illustrate the work described.
+    </p>
+    <Projects />
+    <p class="sub">
+      More from the archive{" "}
+      <a href={company.archive + "/residential"}>Residential framing ↗</a> ·{" "}
+      <a href={company.archive + "/tilt-up"}>Tilt-up support ↗</a> ·{" "}
+      <a href={company.archive + "/gallery"}>Custom work ↗</a>
+    </p>
+  </section>
+</Layout>

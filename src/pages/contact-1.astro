@@ -1,0 +1,245 @@
+---
+import Layout from "../components/Layout.astro";
+import Arrow from "../components/Arrow.astro";
+import { company, plans, quote } from "../content";
+---
+
+<Layout
+  title="Contact"
+  description="Prepare a framing scope or a residential project inquiry for Brice Frillici."
+>
+  <section class="wrap section inside">
+    <div>
+      <div class="mono location">Contact / {company.city}</div>
+      <h1 id="title">{plans.label}</h1>
+      <p class="lead" id="prompt">
+        Describe the package and bid timing. Leave out private plans, links and
+        street addresses.
+      </p>
+      <p class="notice">
+        <strong>Draft preview</strong> · Use sample details only. Nothing is
+        sent or saved.
+      </p>
+    </div>
+    <div>
+      <div class="modes">
+        <button data-type="scope" aria-pressed="true">
+          Contractor
+        </button>
+        <button data-type="quote" aria-pressed="false">
+          Homeowner
+        </button>
+      </div>
+      <form autocomplete="off" method="dialog">
+        <label>
+          Reply email
+          <input
+            type="email"
+            id="reply"
+            required
+            maxlength="254"
+            placeholder="name@example.com"
+          />
+        </label>
+        <label>
+          Town or city
+          <input id="town" required maxlength="90" placeholder="Kent" />
+        </label>
+        <label id="project" hidden>
+          Project type
+          <select id="kind">
+            <option value="">Choose a project</option>
+            {[
+              "Deck",
+              "Pergola",
+              "Small garage",
+              "Shed",
+              "Other small build",
+            ].map((item) => (
+              <option>{item}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          <span id="scope">Work package</span>
+          <textarea
+            id="details"
+            required
+            maxlength="2000"
+            rows="4"
+            placeholder="What needs to be framed?"
+          ></textarea>
+        </label>
+        <label>
+          <span id="timing">Timing or bid deadline</span>
+          <input
+            id="when"
+            required
+            maxlength="150"
+            placeholder="Bid due in two weeks"
+          />
+        </label>
+        <button class="btn" type="submit">
+          Review inquiry <Arrow />
+        </button>
+      </form>
+      <section id="review" hidden>
+        <h2 tabindex="-1">Inquiry preview</h2>
+        <p role="status">Your sample is complete. Nothing has been sent.</p>
+        <dl></dl>
+        <button class="btn outline" id="edit">
+          Edit details
+        </button>
+      </section>
+      <noscript>Enable JavaScript to try the inquiry preview.</noscript>
+    </div>
+  </section>
+  <script define:vars={{ plans, quote }}>
+    const el = (id) => document.getElementById(id);
+    const form = document.querySelector("form");
+    const buttons = document.querySelectorAll("[data-type]");
+    const fields = [...form.querySelectorAll("input,textarea,select")];
+    const drafts = {};
+    let mode;
+    function edit() {
+      form.hidden = false;
+      el("review").hidden = true;
+    }
+    function switchMode(type) {
+      if (mode === type) return;
+      if (mode) drafts[mode] = fields.map((field) => field.value);
+      mode = type;
+      edit();
+      const home = type === "quote";
+      buttons.forEach((button) =>
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.type === mode),
+        ),
+      );
+      el("title").textContent = home ? quote.label : plans.label;
+      el("prompt").textContent = home
+        ? "Tell me what you want to build and roughly when. A town and approximate dimensions are enough to start."
+        : "Describe the package and bid timing. Leave out private plans, links and street addresses.";
+      el("project").hidden = !home;
+      el("kind").required = home;
+      el("scope").textContent = home ? "Project description" : "Work package";
+      el("details").placeholder = home
+        ? "What do you have in mind?"
+        : "What needs to be framed?";
+      el("timing").textContent = home
+        ? "Desired timing"
+        : "Timing or bid deadline";
+      el("when").placeholder = home ? "This summer" : "Bid due in two weeks";
+      fields.forEach((field, i) => {
+        field.value = drafts[type]?.[i] ?? "";
+        field.setCustomValidity("");
+      });
+    }
+    function readMode() {
+      switchMode(
+        new URLSearchParams(location.search).get("type") === "quote"
+          ? "quote"
+          : "scope",
+      );
+    }
+    readMode();
+    window.addEventListener("popstate", readMode);
+    buttons.forEach(
+      (button) =>
+        (button.onclick = () => {
+          if (mode !== button.dataset.type) {
+            history.pushState(null, "", "?type=" + button.dataset.type);
+            readMode();
+          }
+        }),
+    );
+    for (const field of fields)
+      field.oninput = () => field.setCustomValidity("");
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      for (const field of fields)
+        if (field.required && !field.value.trim())
+          field.setCustomValidity("Enter a value before continuing.");
+      if (!form.reportValidity()) return;
+      const list = document.querySelector("dl");
+      list.replaceChildren();
+      for (const field of fields.filter((field) => field.required)) {
+        const key = document.createElement("dt");
+        const value = document.createElement("dd");
+        key.textContent = field.labels[0].firstChild.textContent;
+        value.textContent = field.value.trim();
+        list.append(key, value);
+      }
+      form.hidden = true;
+      el("review").hidden = false;
+      el("review").querySelector("h2").focus();
+    };
+    el("edit").onclick = () => {
+      edit();
+      el("reply").focus();
+    };
+  </script>
+</Layout>
+<style>
+  .modes {
+    display: flex;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 24px;
+  }
+  .modes button {
+    flex: 1;
+    padding: 13px;
+    font-weight: 700;
+  }
+  [aria-pressed="true"] {
+    color: var(--rust);
+    box-shadow: 0 2px var(--rust);
+  }
+  input,
+  textarea,
+  select {
+    display: block;
+    width: 100%;
+    background: #fffdf8;
+    border: 1px solid #97958f;
+    padding: 11px 14px;
+    border-radius: 0;
+    margin-top: 6px;
+    font-size: 16px;
+    font-weight: 450;
+  }
+  label,
+  dt {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  textarea {
+    resize: vertical;
+  }
+  .notice {
+    border-left: 3px solid var(--rust);
+    padding-left: 16px;
+    font-size: 15px;
+    max-width: 39ch;
+  }
+  #review p {
+    margin-top: 15px;
+  }
+  dl {
+    margin: 26px 0;
+  }
+  dl :global(dt) {
+    font-weight: bold;
+  }
+  dl :global(dd) {
+    margin: 3px 0 18px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .inside > div {
+    min-width: 0;
+  }
+</style>

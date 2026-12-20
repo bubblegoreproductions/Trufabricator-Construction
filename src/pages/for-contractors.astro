@@ -1,0 +1,49 @@
+---
+import Layout from "../components/Layout.astro";
+import Arrow from "../components/Arrow.astro";
+import { company, plans } from "../content";
+---
+
+<Layout
+  title="For contractors"
+  description="Submit a carpentry scope for bid review in Kent and South King County."
+>
+  <section class="wrap section inside">
+    <div>
+      <div class="mono location">
+        {company.city} / {company.area}
+      </div>
+      <h1>For contractors</h1>
+      <p class="lead">
+        I take on defined carpentry packages for general contractors, primes and
+        small public works buyers. A small structure, a run of framed walls or a
+        timber assembly is a good place to start.
+      </p>
+      <a class="btn" href={plans.href}>
+        {plans.label}
+        <Arrow up />
+      </a>
+    </div>
+    <div class="copy">
+      <h2>What to include</h2>
+      <p>
+        Describe the <a href="/framing/">framing scope</a>, general location,
+        approximate quantities and who supplies materials. Include the bid
+        deadline, expected start and site access constraints.
+      </p>
+      <h2>Sharing drawings</h2>
+      <p>
+        Start with a short description. Keep plans, private links and sensitive
+        documents out of the inquiry. We’ll agree on a way to share the relevant
+        sheets after we establish fit.
+      </p>
+      <h2>Public work</h2>
+      <p>
+        Include the solicitation number and any prevailing wage, reporting or
+        qualification requirements. Check{" "}
+        <a href="/business-credentials/">current credentials</a> and confirm
+        capacity before listing a subcontractor.
+      </p>
+    </div>
+  </section>
+</Layout>

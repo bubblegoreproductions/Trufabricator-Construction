@@ -1,0 +1,67 @@
+---
+import Layout from "../components/Layout.astro";
+import Arrow from "../components/Arrow.astro";
+import { company, quote, projects } from "../content";
+---
+
+<Layout
+  title="Carpentry services"
+  description="Structural framing for contractors and decks, pergolas and small garages for homeowners near Kent, Washington."
+>
+  <section class="wrap section inside">
+    <div>
+      <div class="mono location">
+        {company.city} / {company.area}
+      </div>
+      <h1>Services</h1>
+      <p class="lead">
+        I’m {company.owner}, owner and carpenter at Trufabricator. I work with
+        contractors on defined framing packages and with homeowners on small
+        builds.
+      </p>
+      <a class="text" href="#homeowners">
+        For homeowners ↓
+      </a>
+    </div>
+    <div>
+      <a class="item" href="/framing/">
+        Structural framing & rough carpentry <Arrow />
+      </a>
+      <a class="item" href="/for-contractors/">
+        Contractors & small public works <Arrow />
+      </a>
+      <a class="item" href="/jobs/">
+        Explore projects <Arrow />
+      </a>
+    </div>
+  </section>
+  <section class="band" id="homeowners">
+    <div class="wrap section split">
+      <h2>For homeowners</h2>
+      <div class="copy">
+        <h2>Decks & pergolas</h2>
+        <p>
+          Tell me how you’ll use the space, how high the deck will sit and
+          whether you want shade or an open view. A rough size is enough to
+          start. See{" "}
+          <a href={"/jobs/" + projects[1].slug + "/"}>custom deck design</a>.
+        </p>
+        <h2>Small garages & sheds</h2>
+        <p>
+          Let me know what needs to fit inside, how much room you have and
+          whether you have plans or a foundation. I’ll help define the framing
+          portion. See{" "}
+          <a href={"/jobs/" + projects[2].slug + "/"}>Kent shed planning</a>.
+        </p>
+        <p>
+          I’m based in {company.city}. Include your town so I can check travel
+          and scheduling.
+        </p>
+        <a class="btn" href={quote.href}>
+          {quote.label}
+          <Arrow up />
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

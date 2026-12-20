@@ -1,0 +1,35 @@
+---
+import Layout from "../components/Layout.astro";
+import Drawings from "../components/Drawings.astro";
+import { company, drawings } from "../content";
+---
+
+<Layout
+  title="About Brice Frillici"
+  description="Meet the owner and carpenter behind Trufabricator Construction in Kent, Washington."
+>
+  <section class="wrap section inside">
+    <div>
+      <div class="mono location">Owner & carpenter</div>
+      <h1>{company.owner}</h1>
+      <p class="lead">
+        I run {company.name} in {company.city}. My work centers on structural
+        framing, rough carpentry and small timber structures.
+      </p>
+      <div class="copy">
+        <p>
+          I like to start with the handoffs. What’s already in place, what needs
+          to be framed and what will the next crew need from me?
+        </p>
+        <p>
+          My{" "}
+          <a href={company.archive + "/residential"}>residential archive ↗</a>{" "}
+          includes apprenticeship and jobsite photography. It records my
+          experience across crews, including work for others.
+        </p>
+        <a href="/services/">Explore my services</a>
+      </div>
+    </div>
+    <Drawings items={[drawings[1]]} />
+  </section>
+</Layout>

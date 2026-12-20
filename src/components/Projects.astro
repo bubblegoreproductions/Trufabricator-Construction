@@ -1,0 +1,27 @@
+---
+import { projects } from "../content";
+import Arrow from "./Arrow.astro";
+const Heading = Astro.url.pathname === "/" ? "h3" : "h2";
+---
+
+<div class="cards">
+  {projects.map((p) => (
+    <a href={"/jobs/" + p.slug + "/"}>
+      <div class="study">
+        <img
+          loading="lazy"
+          width="775"
+          height="573"
+          src={"/" + p.image + ".webp"}
+          alt={p.alt}
+        />
+      </div>
+      <div class="mono">
+        {p.category} · {p.area}
+      </div>
+      <Heading class="project-title">
+        {p.title} <Arrow up />
+      </Heading>
+    </a>
+  ))}
+</div>

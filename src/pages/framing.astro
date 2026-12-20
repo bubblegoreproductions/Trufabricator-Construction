@@ -1,0 +1,67 @@
+---
+import Layout from "../components/Layout.astro";
+import Drawings from "../components/Drawings.astro";
+import Arrow from "../components/Arrow.astro";
+import { company, plans, projects } from "../content";
+---
+
+<Layout
+  title="Structural framing in Kent, WA"
+  description="Floor, wall and roof framing packages in South King County. Review scope, trade handoffs and bid requirements."
+>
+  <section class="wrap section inside">
+    <div>
+      <div class="mono location">
+        {company.city} / {company.area}
+      </div>
+      <h1>
+        Structural framing<span>.</span>
+      </h1>
+      <p class="lead">
+        I work from your structural plans to lay out and frame floors, walls and
+        roofs. For a bid, start with the work you need covered, the site
+        location and the date you need a price.
+      </p>
+      <a class="btn" href={plans.href}>
+        {plans.label}
+        <Arrow up />
+      </a>
+    </div>
+    <Drawings />
+  </section>
+  <section class="band">
+    <div class="wrap section split">
+      <h2>Scope & handoff</h2>
+      <div class="copy">
+        <h2>Before layout</h2>
+        <p>
+          We’ll check the drawings, foundation conditions and access. Identify
+          who supplies lumber, connectors, lifts and layout control, especially
+          on a tight site.
+        </p>
+        <h2>Through rough framing</h2>
+        <p>
+          Mark the floor system, wall lines, openings, sheathing, blocking and
+          roof members to include. I’ll flag questions about connections for the
+          design team before the work is priced.
+        </p>
+        <h2>At handoff</h2>
+        <p>
+          We’ll agree on inspection milestones and what the next crew needs
+          ready. Engineering, foundation work, steel erection, roofing and
+          finish trades are separate from the wood framing package.
+        </p>
+        <a href="/for-contractors/">Bid instructions for contractors</a>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section split">
+    <h2>Related project</h2>
+    <div class="copy">
+      <a class="item" href={"/jobs/" + projects[0].slug + "/"}>
+        {projects[0].title} <Arrow />
+      </a>
+      <p>{projects[0].intro}</p>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,43 @@
+---
+import Layout from "../../components/Layout.astro";
+import Drawings from "../../components/Drawings.astro";
+import Arrow from "../../components/Arrow.astro";
+import { company, projects } from "../../content";
+export function getStaticPaths() {
+  return projects.map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+const { project: p } = Astro.props;
+---
+
+<Layout title={p.title} description={p.intro}>
+  <section class="wrap section inside">
+    <div>
+      <a class="mono location" href="/jobs/">
+        Projects / {p.area}
+      </a>
+      <h1>{p.title}</h1>
+      <p class="lead">{p.intro}</p>
+      <a class="text" href={company.archive + "/links/" + p.source}>
+        Original field note <Arrow up />
+      </a>
+    </div>
+    <Drawings
+      items={[{ id: p.image, alt: p.alt, title: "Framing illustration" }]}
+    />
+  </section>
+  <section class="band">
+    <div class="wrap section split">
+      <h2>Planning a similar project?</h2>
+      <div class="copy">
+        <p>{p.detail}</p>
+        <a href={p.link}>{p.service}</a>
+        <a class="btn" href={p.action.href}>
+          {p.action.label} <Arrow up />
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,57 @@
+---
+import { drawings } from "../content";
+import Arrow from "./Arrow.astro";
+const { items = drawings } = Astro.props as { items?: typeof drawings };
+---
+
+<figure class="plates">
+  <div class="board">
+    {items.map(({ id, alt }, i) => (
+      <img
+        src={"/" + id + ".webp"}
+        width="1860"
+        height="1374"
+        hidden={i !== 0}
+        alt={alt}
+        loading={i === 0 ? "eager" : "lazy"}
+        fetchpriority={i === 0 ? "high" : "low"}
+      />
+    ))}
+  </div>
+  <figcaption>
+    <span aria-live="polite">
+      {items.map(({ title }, i) => (
+        <span class="mono" hidden={i !== 0}>
+          <b>Fig. 0{i + 1}</b>
+          <i></i>
+          {title}
+        </span>
+      ))}
+    </span>
+    {items.length > 1 && (
+      <div class="controls">
+        <button aria-label="Previous drawing">
+          <Arrow />
+        </button>
+        <button aria-label="Next drawing">
+          <Arrow />
+        </button>
+      </div>
+    )}
+  </figcaption>
+</figure>
+<script>
+  for (const figure of document.querySelectorAll(".plates")) {
+    const images = figure.querySelectorAll("img");
+    const labels = figure.querySelectorAll<HTMLElement>(".mono");
+    let index = 0;
+    figure.querySelectorAll("button").forEach((button, i) => {
+      button.onclick = () => {
+        index = (index + (i === 0 ? -1 : 1) + images.length) % images.length;
+        images.forEach((img, j) => {
+          img.hidden = labels[j].hidden = index !== j;
+        });
+      };
+    });
+  }
+</script>

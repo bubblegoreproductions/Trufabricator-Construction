@@ -1,0 +1,72 @@
+---
+import Layout from "../components/Layout.astro";
+import Arrow from "../components/Arrow.astro";
+import Drawings from "../components/Drawings.astro";
+import Projects from "../components/Projects.astro";
+import { company, plans, quote } from "../content";
+---
+
+<Layout
+  title="Structural Framing & Rough Carpentry in Kent, WA"
+  description="Framing and timber work for contractors, small public projects and homeowners in Kent and South King County."
+>
+  <section class="wrap hero">
+    <div>
+      <div class="mono location">
+        {company.city} <em>/</em> {company.area}
+      </div>
+      <h1>
+        Structural
+        <br /> framing &amp; rough
+        <br /> carpentry<span>.</span>
+      </h1>
+      <p class="lead">
+        I’m {company.owner}. I take on framing and timber work for contractors
+        and small public projects in {company.area}.
+      </p>
+      <div class="actions">
+        <a class="btn" href={plans.href}>
+          {plans.label}
+          <Arrow up />
+        </a>
+        <a class="btn outline" href="/services/">
+          View Services
+          <Arrow />
+        </a>
+      </div>
+      <p class="sub">
+        Planning a deck, pergola or small garage?{" "}
+        <a href={quote.href}>{quote.label}</a>
+      </p>
+    </div>
+    <Drawings />
+  </section>
+  <section class="band">
+    <div class="wrap section">
+      <div class="row">
+        <h2>Selected projects</h2>
+        <a class="text" href="/jobs/">
+          View all projects <Arrow />
+        </a>
+      </div>
+      <Projects />
+    </div>
+  </section>
+  <section class="wrap section split">
+    <h2>Services</h2>
+    <div>
+      <a class="item" href="/framing/">
+        Structural framing & rough carpentry <Arrow up />
+      </a>
+      <a class="item" href="/for-contractors/">
+        Subcontracting & small public works <Arrow up />
+      </a>
+      <a class="item" href="/services/#homeowners">
+        Decks, pergolas & garages <Arrow up />
+      </a>
+      <a class="text" href="/business-credentials/">
+        Check credentials <Arrow />
+      </a>
+    </div>
+  </section>
+</Layout>
