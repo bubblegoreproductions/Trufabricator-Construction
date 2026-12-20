@@ -1,0 +1,30 @@
+name: Verify Netlify development site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-development
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npm run build && npm test
+      - name: Verify live revision, header, meta tags and robots.txt
+        run: node scripts/check-deploy.mjs
+        env:
+          EXPECTED_COMMIT: ${{ github.sha }}
