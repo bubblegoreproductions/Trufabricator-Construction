@@ -1,0 +1,32 @@
+name: Inventory legacy video sources
+on:
+  push:
+    branches: [v2-squarespace]
+    paths: ['migration/supplement.mjs', '.github/workflows/legacy.yml']
+permissions:
+  contents: write
+jobs:
+  measure:
+    if: github.ref == 'refs/heads/v2-squarespace'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: node migration/supplement.mjs
+      - name: Save public video references
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/capture/legacy-video.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Identify short-post media providers [skip netlify]'
+            git -c credential.helper='!gh auth git-credential' push origin HEAD:v2-squarespace
+          fi
