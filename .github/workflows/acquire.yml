@@ -3,8 +3,7 @@ on:
   push:
     branches: [v2-squarespace]
     paths:
-      - '.github/workflows/acquire.yml'
-      - 'migration/acquire.mjs'
+      - 'migration/refresh-inventory.txt'
   workflow_dispatch:
 permissions:
   contents: write

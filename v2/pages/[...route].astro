@@ -1,0 +1,35 @@
+---
+import {canonical,content,pages,trees} from '../render.mjs';
+import '../site.css';
+export function getStaticPaths(){
+  return Object.keys(trees).map(source=>({params:{route:canonical(source).slice(1)||undefined},props:{source}}))
+}
+const {source}=Astro.props;
+const meta=pages[source];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <link rel="icon" href="data:,"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex"/>
+  {process.env.COMMIT_REF && <meta name="build-revision" content={process.env.COMMIT_REF}/>}
+  <title>{meta.title}</title>
+  {meta.description && <meta name="description" content={meta.description}/>}
+  {source==='/links'&&<script is:inline>
+    const offset=new URLSearchParams(location.search).get("offset");
+    if(/^\d{13}$/.test(offset)) location.replace("/links/archive/"+offset+"/");
+  </script>}
+</head>
+<body class:list={[{homepage:source==="/"||source==="/about"}]}>
+  <Fragment set:html={content(source)}/>
+  <dialog id="lightbox" aria-label="Gallery viewer">
+    <button type="button" aria-label="Close viewer" id="close">×</button>
+    <button type="button" aria-label="Previous image" id="prev">‹</button>
+    <figure><img alt=""/><figcaption aria-live="polite"></figcaption></figure>
+    <button type="button" aria-label="Next image" id="next">›</button>
+  </dialog>
+  <script src="../controls.js"></script>
+</body>
+</html>

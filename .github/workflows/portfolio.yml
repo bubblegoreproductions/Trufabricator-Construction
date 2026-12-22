@@ -1,0 +1,42 @@
+name: Build approved portfolio web copies
+on:
+  push:
+    branches: [v2-squarespace]
+    paths: ['.github/workflows/portfolio.yml', 'migration/refresh-portfolio.txt']
+permissions:
+  contents: write
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/v2-squarespace'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      CHROMIUM_PATH: /usr/bin/google-chrome
+      REQUIRE_MEDIA: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: node migration/acquire.mjs portfolio
+      - run: node migration/derive.mjs
+      - run: npm run build && npm test
+      - name: Save only approved web variants to the V2 branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f v2/static/media/*.webp v2/static/media/index.json
+          if ! git diff --cached --quiet; then
+            git commit -q -m 'Preserve rights-cleared portfolio photos as local responsive derivatives [skip netlify]'
+            git -c credential.helper='!gh auth git-credential' push origin HEAD:v2-squarespace
+          fi
+      - name: Check navigation, gallery and responsive views with real photos
+        run: |
+          npm run preview -- --port 4321 &
+          for i in {1..30}; do curl -sf http://localhost:4321/ >/dev/null && break; sleep 1; done
+          npm run test:browser

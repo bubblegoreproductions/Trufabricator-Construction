@@ -135,7 +135,7 @@ async function photos(){
  if(existsSync('docs/capture/pages.json')){
   for(const page of Object.values(read('capture/pages')))for(const image of page.images||[])if(image.source.startsWith(cdn))extra.add(image.source);
  }
- const list=images.concat([...extra].map(source=>({source,id:sha(source).slice(0,18)})));
+ const list=process.argv[2]==='portfolio'?images.filter(i=>i.rights==='portfolio-approved'):images.concat([...extra].map(source=>({source,id:sha(source).slice(0,18)})));
  await pool(list,4,async ({source,id})=>{
   if(!source.startsWith(cdn)||!/^[a-f0-9]{18}$/.test(id))throw Error('Invalid inventory entry');
   const master=directory+'/masters/'+id;
@@ -150,8 +150,8 @@ async function photos(){
    }catch(e){report[id]={status:error(e),source:byUrl.has(source)?undefined:source};if(e.message==='HTTP 403')break}
   }
  });
- save('retrieval',Object.fromEntries(list.map(({id})=>[id,report[id]])));
+ if(process.argv[2]!=='portfolio')save('retrieval',Object.fromEntries(list.map(({id})=>[id,report[id]])));
  console.log('::notice::Retrieved '+Object.values(report).filter(x=>x.status==='retrieved').length+' / '+list.length+' source images');
 }
-if(process.argv[2]!=='images')await crawl();
+if(!['images','portfolio'].includes(process.argv[2]))await crawl();
 if(process.argv[2]!=='pages')await photos();

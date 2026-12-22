@@ -1,0 +1,73 @@
+@import '@fontsource-variable/jost';
+body{margin:0;background:#fff;color:#111;font:400 17px/1.6 futura-pt,'Jost Variable',sans-serif;letter-spacing:.01em;overflow-wrap:anywhere}
+a{color:#5d7992;text-decoration:none}
+button{background:none;color:inherit;font:inherit;padding:0;border:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #345575;outline-offset:3px}
+#header,#page{max-width:1100px;margin:auto;padding:30px}
+#header{padding-bottom:30px}
+#page{padding-top:30px;padding-bottom:60px}
+#logo .logo{margin:0;font:700 56px/1.2 Arial,Helvetica,sans-serif;letter-spacing:normal;color:#000}
+.logo-subtitle{font:14px/2.2 Iceland,'Times New Roman',serif;letter-spacing:4.51px;color:#636363}
+#mobileNav,#mobileMenuLink{display:none}
+.main-nav ul{margin:0;padding:0;list-style:none}
+#topNav ul{display:flex;flex-wrap:wrap;gap:20px;align-items:center;height:67.2px}
+#topNav a{display:block;color:#000;font-size:13px;line-height:26px;letter-spacing:.04em;padding:20.6px 0;transform:translateY(15px)}
+.main-nav a:hover,#topNav a:hover{color:#5d7992}
+.sqs-layout{margin:0 -17px}
+.sqs-row{display:flex;flex-wrap:wrap}
+.sqs-row .sqs-row{margin:0}
+.col{min-width:0;width:100%}
+.span-1{width:8.333%}.span-2{width:16.666%}.span-3{width:25%}.span-4{width:33.333%}.span-5{width:41.666%}.span-6{width:50%}.span-7{width:58.333%}.span-8{width:66.666%}.span-9{width:75%}.span-10{width:83.333%}.span-11{width:91.666%}
+.sqs-block{padding:17px}
+.col>.sqs-block:first-child{padding-top:0}
+.sqs-html-content>:first-child{margin-top:0}
+.sqs-html-content>:last-child{margin-bottom:0}
+p{margin:1em 0}
+h1,h2,h3{color:#aaa;line-height:1.4;letter-spacing:.04em;font-weight:300;margin:1em 0}
+h1{font-size:32px}h2{font-size:25.6px}h3{font-size:20.48px}
+h1 a,h2 a,h3 a{color:inherit}
+figure{margin:0}
+img,[data-unavailable]{display:block;width:100%;height:auto}
+[data-unavailable]{color:#555;font-size:14px;display:grid;place-content:center;text-align:center}
+.sqs-gallery-container{--gutter:20px;--columns:4}
+.homepage .sqs-gallery-container{--gutter:28px}
+.sqs-gallery-thumbnails-per-row-2{--columns:2}
+.sqs-gallery-thumbnails-per-row-3{--columns:3}
+.sqs-gallery-thumbnails-per-row-6{--columns:6}
+.sqs-gallery{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:var(--gutter)}
+.image-slide-anchor{display:block;aspect-ratio:1;overflow:hidden;width:100%}
+.image-slide-anchor>*:last-child{height:100%;object-fit:cover}
+.v6-visually-hidden{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.sqs-image-shape-container-element{position:relative}
+.sqs-image-shape-container-element>*{position:absolute;inset:0;height:100%;object-fit:cover}
+.entry-title{margin:0 0 5px}
+.entry-info{color:#999}
+.entry-info a{color:inherit}
+.excerpt-thumb{margin-top:20px}
+.entry-content{margin:17px 0}
+article{margin-bottom:3em}
+.article-list,.pagination,.hentry:not(.article-list *){max-width:765px}
+.pagination{display:flex;justify-content:space-between}
+#lightbox{background:#111;color:white;border:0;padding:0;max-width:100%;width:100%;height:100%;max-height:100%;margin:0}
+#lightbox[open]{display:grid;grid-template-columns:48px 1fr 48px;align-items:center}
+#lightbox::backdrop{background:black}
+#lightbox button{color:white;font-size:38px;height:60px}
+#close{position:absolute;top:0;right:0;width:48px}
+#lightbox img{object-fit:contain;height:calc(100dvh - 150px)}
+#lightbox img[hidden]{display:none}
+figcaption{text-align:center}
+@media(max-width:1000px){
+ #topNav{display:none}
+ #mobileMenuLink{display:block;background:#f7f7f7;padding:15px;text-align:center}
+ #mobileMenuLink button{display:block;width:100%;line-height:27.2px;font-size:14px;letter-spacing:.68px;text-transform:uppercase}
+ #mobileNav.is-open{display:block;background:#f7f7f7;text-align:center;padding:20px 0}
+ #mobileNav a{display:block;padding:8px;color:#111}
+ #header{text-align:center;padding:30px 20px}
+ #logo .logo{font-size:min(56px,calc((100vw - 40px)/8.53))}
+ #page{margin:30px 20px 60px;padding:0}
+ .sqs-gallery-container{--columns:2}
+ .col>.sqs-block:first-child{padding-top:17px}
+}
+@media(max-width:640px){.sqs-row>.col{width:100%}}
+.sqs-gallery-block-stacked .sqs-gallery {display:block}
+.image-wrapper + .image-wrapper{margin-top:20px}
