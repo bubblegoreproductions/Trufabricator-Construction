@@ -2,6 +2,8 @@
  "/": {
   "status": 200,
   "final": "/",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Specialty Rough Carpentry Contractor in Kent, Washington | TRUFABRICATOR CONSTRUCTION",
   "description": "Washington State–licensed specialty contractor providing residential framing, garage construction, deck building, and structural carpentry services throughout Kent and South King County.",
   "canonical": "https://www.trufabricator.com",
@@ -65,7 +67,16 @@
     ]
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-3\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 3,
+    "columns": 3,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -77,7 +88,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
-   "https://secure.lni.wa.gov/verify/Detail.aspx",
+   "https://secure.lni.wa.gov/verify/Detail.aspx?UBI=606037521&LIC=TRUFAC*749B6",
    "/business-credentials",
    "/deck-build-plans",
    "/garage-building",
@@ -92,6 +103,8 @@
  "/about": {
   "status": 200,
   "final": "/about",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Specialty Rough Carpentry Contractor in Kent, Washington | TRUFABRICATOR CONSTRUCTION",
   "description": "Washington State–licensed specialty contractor providing residential framing, garage construction, deck building, and structural carpentry services throughout Kent and South King County.",
   "canonical": "https://www.trufabricator.com",
@@ -155,7 +168,16 @@
     ]
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-3\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 3,
+    "columns": 3,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -167,7 +189,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
-   "https://secure.lni.wa.gov/verify/Detail.aspx",
+   "https://secure.lni.wa.gov/verify/Detail.aspx?UBI=606037521&LIC=TRUFAC*749B6",
    "/business-credentials",
    "/deck-build-plans",
    "/garage-building",
@@ -183,6 +205,8 @@
  "/business-credentials": {
   "status": 200,
   "final": "/business-credentials",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Licensed & Bonded Framing Contractor | Kent, WA — TRUFABRICATOR CONSTRUCTION",
   "description": "Trufabricator Construction is a licensed, bonded, and insured framing and rough carpentry contractor serving Kent, South King County, and Pierce County, WA. View our verified Washington State contractor license, UBI, active bond, and $1M/$2M general liability coverage. Trufabricator LLC meets the compliance standards required by restoration firms, commercial clients, and general contractors.",
   "canonical": "https://www.trufabricator.com/business-credentials",
@@ -211,6 +235,8 @@
  "/contact-1": {
   "status": 200,
   "final": "/contact-1",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Contact Rough Carpentry Contractor in Kent WA | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Request a consultation for structural framing, decks, garages, additions, and specialty rough carpentry services in Kent and South King County.",
   "canonical": "https://www.trufabricator.com/contact-1",
@@ -241,6 +267,8 @@
  "/custom-structures": {
   "status": 200,
   "final": "/custom-structures",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Custom Structures Builder in Kent, South King & Pierce County, WA | Accessory Buildings and Outdoor Framing — TRUFABRICATOR CONSTRUCTION",
   "description": "Custom accessory buildings, sheds, pergolas, and outdoor framing in Kent, South King County, and Pierce County. Durable, code-aware carpentry builds.",
   "canonical": "https://www.trufabricator.com/custom-structures",
@@ -272,6 +300,8 @@
  "/deck-build-plans": {
   "status": 200,
   "final": "/deck-build-plans",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Deck Build Plans — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/deck-build-plans",
@@ -367,7 +397,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 12,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -390,6 +429,8 @@
  "/deck-construction": {
   "status": 200,
   "final": "/deck-construction",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Deck Building Contractor in Kent, WA | Structural Deck Framing Services — TRUFABRICATOR CONSTRUCTION",
   "description": "Structural deck framing and outdoor carpentry services in Kent and South King and Pierce County. Code-compliant builds with durable materials and precise layout.",
   "canonical": "https://www.trufabricator.com/deck-construction",
@@ -421,6 +462,8 @@
  "/design": {
   "status": 200,
   "final": "/design",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Large-Scale Sculpture Concepts & Public Art Design | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Conceptual large-format sculpture designs developed through digital modeling and AI-assisted fabrication studies, exploring structural form, civic installation, and community engagement.",
   "canonical": "https://www.trufabricator.com/design",
@@ -999,7 +1042,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-3\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 81,
+    "columns": 3,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -1024,6 +1076,8 @@
  "/finish": {
   "status": 200,
   "final": "/finish",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Finish Carpentry Installation in Kent WA | Trim, Doors & Interior Work — TRUFABRICATOR CONSTRUCTION",
   "description": "Finish carpentry installation in Kent, South King and Pierce County, WA. Trim, doors, casing, shelving, and interior woodwork installed with precise layout, clean detailing, and code-aligned carpentry practices.",
   "canonical": "https://www.trufabricator.com/finish",
@@ -1055,6 +1109,8 @@
  "/framing": {
   "status": 200,
   "final": "/framing",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Framing Contractor in Kent WA | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Residential structural framing services for new homes, additions, and major structural modifications throughout Kent, South King, and Pierce County communities. Wall layout, floor systems, roof framing, and inspection-ready construction sequencing.",
   "canonical": "https://www.trufabricator.com/framing",
@@ -1906,7 +1962,24 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-6\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 96,
+    "columns": 6,
+    "lightbox": true,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-6\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 24,
+    "columns": 6,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -2023,6 +2096,8 @@
  "/framing-1": {
   "status": 200,
   "final": "/framing-1",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Framing Contractor in Kent, South King & Pierce County, WA | Residential Structural Framing — TRUFABRICATOR CONSTRUCTION",
   "description": "Residential structural framing services in Kent, South King County, and Pierce County. New construction, additions, and code-compliant framing repairs.",
   "canonical": "https://www.trufabricator.com/framing-1",
@@ -2054,6 +2129,8 @@
  "/gallery": {
   "status": 200,
   "final": "/gallery",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Custom Carpentry & Creative Woodwork Projects | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Portfolio of custom carpentry, creative woodwork, structural builds, and detailed project execution by Trufabricator Construction. Serving Kent and surrounding communities.",
   "canonical": "https://www.trufabricator.com/gallery",
@@ -3101,7 +3178,32 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 104,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 24,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 20,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -3125,6 +3227,8 @@
  "/garage-building": {
   "status": 200,
   "final": "/garage-building",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Garage Construction Contractor in South King and Pierce County, WA — TRUFABRICATOR CONSTRUCTION",
   "description": "Detached and attached garage construction in Kent, South King, and Pierce County. Structural framing, code-compliant builds, and durable materials.",
   "canonical": "https://www.trufabricator.com/garage-building",
@@ -3155,6 +3259,8 @@
  "/handyman": {
   "status": 200,
   "final": "/handyman",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Home Services in Kent, South King & Pierce County, WA | Residential Repairs and Maintenance — TRUFABRICATOR CONSTRUCTION",
   "description": "Carpentry and Home repairs and maintenance in Kent, South King County, and Pierce County. Structural fixes, installations, and practical home improvements.",
   "canonical": "https://www.trufabricator.com/handyman",
@@ -3186,6 +3292,8 @@
  "/jobs": {
   "status": 200,
   "final": "/jobs",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Construction Projects in South King & Pierce County | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Selected Non-Trufabricator field projects, commercial site experience, and structural carpentry work performed across Washington State, including warehouse, institutional, and residential environments.",
   "canonical": "https://www.trufabricator.com/jobs",
@@ -3785,7 +3893,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 84,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -3808,6 +3925,17 @@
  "/links": {
   "status": 200,
   "final": "/links",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ffdASjhRly4",
+   "https://www.youtube.com/watch?v=u9x28t5SxD8",
+   "https://www.youtube.com/watch?v=cBCH28RafaU",
+   "https://www.youtube.com/watch?v=MAX7tUU0ebQ",
+   "https://www.youtube.com/watch?v=gisdyTBMNyQ",
+   "https://www.youtube.com/watch?v=VXmYKWJsAKQ",
+   "https://www.youtube.com/watch?v=3S2mxRjAAO4",
+   "https://www.youtube.com/watch?v=M-dXTNMZCCc"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -3936,12 +4064,20 @@
    "/links/tag/design#show-archive",
    "/links/2025/9/11/viking-loft-project-plans",
    "/links/2024/8/22/bear-building",
+   "https://www.youtube.com/watch?v=ffdASjhRly4",
    "/links/2024/5/16/miniature-boat-builder",
+   "https://www.youtube.com/watch?v=u9x28t5SxD8",
    "/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art",
+   "https://www.youtube.com/watch?v=cBCH28RafaU",
    "/links/2023/11/12/bishop-castle",
+   "https://www.youtube.com/watch?v=MAX7tUU0ebQ",
    "/links/2023/8/12/rotating-house",
+   "https://www.youtube.com/watch?v=gisdyTBMNyQ",
    "/links/2023/7/18/what-actually-is-a-carpenter",
+   "https://www.youtube.com/watch?v=VXmYKWJsAKQ",
    "/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath",
+   "https://www.youtube.com/watch?v=3S2mxRjAAO4",
+   "https://www.youtube.com/watch?v=M-dXTNMZCCc",
    "/links/2022/12/22/agreed-it-does-seem-like-the-best-job-in-the-world",
    "/links/2022/11/25/oaywxh809ywh9pp153omcgpjhmjdvo",
    "/links?offset=1669440147692"
@@ -3950,6 +4086,8 @@
  "/links//ai-consulting-construction": {
   "status": 200,
   "final": "/links//ai-consulting-construction",
+  "embeds": [],
+  "backgrounds": [],
   "title": "AI Consulting for Construction Companies | Roofing AI Implementation Proposal — TRUFABRICATOR CONSTRUCTION",
   "description": "Standalone AI consulting proposal for roofing and construction companies. Includes scalable architecture, vendor matrix, cost framework, and implementation roadmap designed for real-world field operations.",
   "canonical": "https://www.trufabricator.com/links//ai-consulting-construction",
@@ -3980,6 +4118,8 @@
  "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia": {
   "status": 200,
   "final": "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Serbian Mud Houses — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
@@ -4011,6 +4151,10 @@
  "/links/2020/10/10/nathie-kazkoff-woodworking-and-design": {
   "status": 200,
   "final": "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+  "embeds": [
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA"
+  ],
+  "backgrounds": [],
   "title": "Nathie Kazkoff Woodworking and Design — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
@@ -4035,6 +4179,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/11/frank-lloyd-wright",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia"
   ]
@@ -4042,6 +4187,10 @@
  "/links/2020/10/11/builders-of-the-pacific-coast": {
   "status": 200,
   "final": "/links/2020/10/11/builders-of-the-pacific-coast",
+  "embeds": [
+   "https://vimeo.com/81469450"
+  ],
+  "backgrounds": [],
   "title": "Builders of the Pacific Coast — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/builders-of-the-pacific-coast",
@@ -4066,6 +4215,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/fire-burnt-wood-finishing",
    "/links/2020/10/11/tadao-ando-concrete-architect"
   ]
@@ -4073,6 +4223,10 @@
  "/links/2020/10/11/fire-burnt-wood-finishing": {
   "status": 200,
   "final": "/links/2020/10/11/fire-burnt-wood-finishing",
+  "embeds": [
+   "https://www.youtube.com/watch?v=6fsrLOgl69U"
+  ],
+  "backgrounds": [],
   "title": "Fire Burnt Wood Finishing — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/fire-burnt-wood-finishing",
@@ -4097,6 +4251,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/builders-of-the-pacific-coast"
   ]
@@ -4104,6 +4259,10 @@
  "/links/2020/10/11/frank-lloyd-wright": {
   "status": 200,
   "final": "/links/2020/10/11/frank-lloyd-wright",
+  "embeds": [
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM"
+  ],
+  "backgrounds": [],
   "title": "Frank Lloyd Wright — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/frank-lloyd-wright",
@@ -4128,6 +4287,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/11/tadao-ando-concrete-architect",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design"
   ]
@@ -4135,6 +4295,8 @@
  "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design": {
   "status": 200,
   "final": "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Lichdenberg Machine Lighting Burnt Wood Design — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
@@ -4167,6 +4329,10 @@
  "/links/2020/10/11/tadao-ando-concrete-architect": {
   "status": 200,
   "final": "/links/2020/10/11/tadao-ando-concrete-architect",
+  "embeds": [
+   "https://www.youtube.com/watch?v=iwuEgjVQir8"
+  ],
+  "backgrounds": [],
   "title": "Tadao Ando - Concrete Architect — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/tadao-ando-concrete-architect",
@@ -4191,6 +4357,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/builders-of-the-pacific-coast",
    "/links/2020/10/11/frank-lloyd-wright"
   ]
@@ -4198,6 +4365,10 @@
  "/links/2020/10/11/things-can-always-go-south": {
   "status": 200,
   "final": "/links/2020/10/11/things-can-always-go-south",
+  "embeds": [
+   "https://www.youtube.com/watch?v=yhdB6gqx__o"
+  ],
+  "backgrounds": [],
   "title": "Things can always go south! — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/things-can-always-go-south",
@@ -4222,6 +4393,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods"
   ]
@@ -4229,6 +4401,10 @@
  "/links/2020/10/11/wranglerstar": {
   "status": 200,
   "final": "/links/2020/10/11/wranglerstar",
+  "embeds": [
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M"
+  ],
+  "backgrounds": [],
   "title": "Wranglerstar — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/11/wranglerstar",
@@ -4253,6 +4429,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design"
   ]
@@ -4260,6 +4437,10 @@
  "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer": {
   "status": 200,
   "final": "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+  "embeds": [
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI"
+  ],
+  "backgrounds": [],
   "title": "Colin Furze-Punk Rock Engineer Genius — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
@@ -4284,6 +4465,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
    "/links/2020/10/4/snap-plate-detail"
   ]
@@ -4291,6 +4473,10 @@
  "/links/2020/10/4/insane-matchstick-art": {
   "status": 200,
   "final": "/links/2020/10/4/insane-matchstick-art",
+  "embeds": [
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I"
+  ],
+  "backgrounds": [],
   "title": "Insane matchstick art — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/insane-matchstick-art",
@@ -4315,6 +4501,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life"
   ]
@@ -4322,6 +4509,10 @@
  "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life": {
   "status": 200,
   "final": "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+  "embeds": [
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc"
+  ],
+  "backgrounds": [],
   "title": "Joshua Smith brings miniature inner city buildings to life — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
@@ -4346,6 +4537,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/insane-matchstick-art",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion"
   ]
@@ -4353,6 +4545,10 @@
  "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion": {
   "status": 200,
   "final": "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+  "embeds": [
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8"
+  ],
+  "backgrounds": [],
   "title": " Jungle Survival Build's Underground Tunnel Swimming Pool Around Underground Mansion — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
@@ -4377,6 +4573,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer"
   ]
@@ -4384,6 +4581,10 @@
  "/links/2020/10/4/snap-plate-detail": {
   "status": 200,
   "final": "/links/2020/10/4/snap-plate-detail",
+  "embeds": [
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM"
+  ],
+  "backgrounds": [],
   "title": "Snap, Plate, Detail! by MattBangsWood — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/snap-plate-detail",
@@ -4408,6 +4609,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771"
   ]
@@ -4415,6 +4617,8 @@
  "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods": {
   "status": 200,
   "final": "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Mass Timber projects via StructureCraft. — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
@@ -4522,6 +4726,10 @@
  "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt": {
   "status": 200,
   "final": "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+  "embeds": [
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "The Basics of Reading Construction Drawings — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
@@ -4546,12 +4754,17 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771"
   ]
  },
  "/links/2020/11/12/gaudis-house": {
   "status": 200,
   "final": "/links/2020/11/12/gaudis-house",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w"
+  ],
+  "backgrounds": [],
   "title": "Gaudi's Sagrada Familia — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/12/gaudis-house",
@@ -4575,6 +4788,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
    "/links/2020/11/12/skate-park-in-abandon-church",
    "/links/2020/11/12/smith-mansion-in-wyoming"
@@ -4583,6 +4797,10 @@
  "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles": {
   "status": 200,
   "final": "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+  "embeds": [
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc"
+  ],
+  "backgrounds": [],
   "title": "Geometric Design Magnifico de Islamic Tiles — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
@@ -4606,6 +4824,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
    "/links/2020/11/12/skate-park-in-abandon-church"
@@ -4614,6 +4833,10 @@
  "/links/2020/11/12/skate-park-in-abandon-church": {
   "status": 200,
   "final": "/links/2020/11/12/skate-park-in-abandon-church",
+  "embeds": [
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs"
+  ],
+  "backgrounds": [],
   "title": "Skate Park in Abandon Church — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/12/skate-park-in-abandon-church",
@@ -4637,6 +4860,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
    "/links/2020/11/12/gaudis-house"
@@ -4645,6 +4869,10 @@
  "/links/2020/11/12/smith-mansion-in-wyoming": {
   "status": 200,
   "final": "/links/2020/11/12/smith-mansion-in-wyoming",
+  "embeds": [
+   "https://www.youtube.com/watch?v=-ZA5f241cV8"
+  ],
+  "backgrounds": [],
   "title": "Smith Mansion in Wyoming — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/12/smith-mansion-in-wyoming",
@@ -4668,6 +4896,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
    "/links/2020/11/12/gaudis-house",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3"
@@ -4676,6 +4905,10 @@
  "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures": {
   "status": 200,
   "final": "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA"
+  ],
+  "backgrounds": [],
   "title": "Xiang Duan's mind blowing wooden Sculptures — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
@@ -4699,6 +4932,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
    "/links/2021/1/22/wood-art",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles"
@@ -4707,6 +4941,8 @@
  "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0": {
   "status": 200,
   "final": "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Jungle Genius — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
@@ -4738,6 +4974,10 @@
  "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3": {
   "status": 200,
   "final": "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+  "embeds": [
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk"
+  ],
+  "backgrounds": [],
   "title": "High End Architectural Models — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
@@ -4761,6 +5001,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
    "/links/2020/11/12/smith-mansion-in-wyoming",
    "/links/2020/11/9/wooden-piano"
@@ -4769,6 +5010,10 @@
  "/links/2020/11/9/wooden-piano": {
   "status": 200,
   "final": "/links/2020/11/9/wooden-piano",
+  "embeds": [
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE"
+  ],
+  "backgrounds": [],
   "title": "wooden piano — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/11/9/wooden-piano",
@@ -4792,6 +5037,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0"
@@ -4800,6 +5046,8 @@
  "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771": {
   "status": 200,
   "final": "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Master carpenter builds some cool toys for his grandson — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
@@ -4831,6 +5079,8 @@
  "/links/2021/1/22/wood-art": {
   "status": 200,
   "final": "/links/2021/1/22/wood-art",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Wood Art — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2021/1/22/wood-art",
@@ -4898,7 +5148,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -4918,6 +5177,8 @@
  "/links/2021/3/28/screw-class": {
   "status": 200,
   "final": "/links/2021/3/28/screw-class",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Screw Class — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2021/3/28/screw-class",
@@ -4949,6 +5210,8 @@
  "/links/2022/10/22/concrete-tilt-up-construction-time-laps": {
   "status": 200,
   "final": "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Concrete Tilt-Up Construction /// Time-laps — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/10/22/concrete-tilt-up-construction-time-laps",
@@ -4980,6 +5243,8 @@
  "/links/2022/10/22/mattbangswood-dream-jobsite-manifestation": {
   "status": 200,
   "final": "/links/2022/10/22/mattbangswood-dream-jobsite-manifestation",
+  "embeds": [],
+  "backgrounds": [],
   "title": "MattBangsWood /// Dream Jobsite Manifestation — TRUFABRICATOR CONSTRUCTION",
   "description": " Sometimes you get lucky to work on jobs in the mountains. This is when framing can be one of the coolest jobs possible. Lots of elements come together and it is all like magic.  ",
   "canonical": "https://www.trufabricator.com/links/2022/10/22/mattbangswood-dream-jobsite-manifestation",
@@ -5011,6 +5276,8 @@
  "/links/2022/10/22/mattbangswood-nailing-schedules": {
   "status": 200,
   "final": "/links/2022/10/22/mattbangswood-nailing-schedules",
+  "embeds": [],
+  "backgrounds": [],
   "title": "MattBangsWood /// Nailing Schedules  — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/10/22/mattbangswood-nailing-schedules",
@@ -5042,6 +5309,8 @@
  "/links/2022/10/25/amish-manual-building-move": {
   "status": 200,
   "final": "/links/2022/10/25/amish-manual-building-move",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Amish Manual Building Move! — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/10/25/amish-manual-building-move",
@@ -5073,6 +5342,8 @@
  "/links/2022/10/27/blacktail-studio": {
   "status": 200,
   "final": "/links/2022/10/27/blacktail-studio",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Blacktail Studio — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/10/27/blacktail-studio",
@@ -5104,6 +5375,8 @@
  "/links/2022/10/27/treecycled-pallet-wood-bartops": {
   "status": 200,
   "final": "/links/2022/10/27/treecycled-pallet-wood-bartops",
+  "embeds": [],
+  "backgrounds": [],
   "title": " TreeCycled    Pallet Wood Bartops! — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/10/27/treecycled-pallet-wood-bartops",
@@ -5135,6 +5408,8 @@
  "/links/2022/11/12/james-turrell-is-an-exceptional-large-format-architectural-sculptor": {
   "status": 200,
   "final": "/links/2022/11/12/james-turrell-is-an-exceptional-large-format-architectural-sculptor",
+  "embeds": [],
+  "backgrounds": [],
   "title": "James Turrell - large format architectural sculptor. — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/12/james-turrell-is-an-exceptional-large-format-architectural-sculptor",
@@ -5183,6 +5458,8 @@
  "/links/2022/11/15/dusty-square-designs-makes-catching-mountain-peak-wood-art": {
   "status": 200,
   "final": "/links/2022/11/15/dusty-square-designs-makes-catching-mountain-peak-wood-art",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Dusty Square Designs makes catching mountain peak wood art — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/dusty-square-designs-makes-catching-mountain-peak-wood-art",
@@ -5222,7 +5499,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-2\n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 4,
+    "columns": 2,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -5243,6 +5529,8 @@
  "/links/2022/11/15/humans-are-doing-just-fine": {
   "status": 200,
   "final": "/links/2022/11/15/humans-are-doing-just-fine",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Humans are doing just fine.  — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/humans-are-doing-just-fine",
@@ -5274,6 +5562,8 @@
  "/links/2022/11/15/jack-mack-woodturning-spins-osb": {
   "status": 200,
   "final": "/links/2022/11/15/jack-mack-woodturning-spins-osb",
+  "embeds": [],
+  "backgrounds": [],
   "title": " Jack Mack Woodturning spins OSB! — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/jack-mack-woodturning-spins-osb",
@@ -5305,6 +5595,8 @@
  "/links/2022/11/15/liz-art-creations": {
   "status": 200,
   "final": "/links/2022/11/15/liz-art-creations",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Liz-Art Creations — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/liz-art-creations",
@@ -5336,6 +5628,8 @@
  "/links/2022/11/15/next-level-woodwork": {
   "status": 200,
   "final": "/links/2022/11/15/next-level-woodwork",
+  "embeds": [],
+  "backgrounds": [],
   "title": "deMilked published this amazing post about interesting woodworking projects — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/next-level-woodwork",
@@ -5396,7 +5690,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 7,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -5417,6 +5720,8 @@
  "/links/2022/11/15/ray-whitby-torus": {
   "status": 200,
   "final": "/links/2022/11/15/ray-whitby-torus",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Ray Whitby Torus — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/ray-whitby-torus",
@@ -5448,6 +5753,8 @@
  "/links/2022/11/15/the-frontier-os27": {
   "status": 200,
   "final": "/links/2022/11/15/the-frontier-os27",
+  "embeds": [],
+  "backgrounds": [],
   "title": "The Frontier OS27 — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/15/the-frontier-os27",
@@ -5479,6 +5786,8 @@
  "/links/2022/11/25/oaywxh809ywh9pp153omcgpjhmjdvo": {
   "status": 200,
   "final": "/links/2022/11/25/oaywxh809ywh9pp153omcgpjhmjdvo",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Nice shop! — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/11/25/oaywxh809ywh9pp153omcgpjhmjdvo",
@@ -5510,6 +5819,10 @@
  "/links/2022/12/22/agreed-it-does-seem-like-the-best-job-in-the-world": {
   "status": 200,
   "final": "/links/2022/12/22/agreed-it-does-seem-like-the-best-job-in-the-world",
+  "embeds": [
+   "https://www.youtube.com/watch?v=M-dXTNMZCCc"
+  ],
+  "backgrounds": [],
   "title": "Agreed. It does seem like the best job in the world. — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2022/12/22/agreed-it-does-seem-like-the-best-job-in-the-world",
@@ -5533,6 +5846,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=M-dXTNMZCCc",
    "/links/2022/12/22/agreed-it-does-seem-like-the-best-job-in-the-world",
    "/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath",
    "/links/2022/11/25/oaywxh809ywh9pp153omcgpjhmjdvo"
@@ -5541,6 +5855,10 @@
  "/links/2023/11/12/bishop-castle": {
   "status": 200,
   "final": "/links/2023/11/12/bishop-castle",
+  "embeds": [
+   "https://www.youtube.com/watch?v=MAX7tUU0ebQ"
+  ],
+  "backgrounds": [],
   "title": "Bishop Castle — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2023/11/12/bishop-castle",
@@ -5565,6 +5883,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2023/11/12/bishop-castle",
+   "https://www.youtube.com/watch?v=MAX7tUU0ebQ",
    "/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art",
    "/links/2023/8/12/rotating-house"
   ]
@@ -5572,6 +5891,10 @@
  "/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath": {
   "status": 200,
   "final": "/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath",
+  "embeds": [
+   "https://www.youtube.com/watch?v=3S2mxRjAAO4"
+  ],
+  "backgrounds": [],
   "title": "Creative people astonish the world into taking its next breath — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath",
@@ -5596,6 +5919,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath",
+   "https://www.youtube.com/watch?v=3S2mxRjAAO4",
    "/links/2023/7/18/what-actually-is-a-carpenter",
    "/links/2022/12/22/agreed-it-does-seem-like-the-best-job-in-the-world"
   ]
@@ -5603,6 +5927,10 @@
  "/links/2023/7/18/what-actually-is-a-carpenter": {
   "status": 200,
   "final": "/links/2023/7/18/what-actually-is-a-carpenter",
+  "embeds": [
+   "https://www.youtube.com/watch?v=VXmYKWJsAKQ"
+  ],
+  "backgrounds": [],
   "title": "What actually is a Carpenter? — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2023/7/18/what-actually-is-a-carpenter",
@@ -5627,6 +5955,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2023/7/18/what-actually-is-a-carpenter",
+   "https://www.youtube.com/watch?v=VXmYKWJsAKQ",
    "/links/2023/8/12/rotating-house",
    "/links/2023/6/14/creative-people-astonish-the-world-into-taking-its-next-breath"
   ]
@@ -5634,6 +5963,10 @@
  "/links/2023/8/12/rotating-house": {
   "status": 200,
   "final": "/links/2023/8/12/rotating-house",
+  "embeds": [
+   "https://www.youtube.com/watch?v=gisdyTBMNyQ"
+  ],
+  "backgrounds": [],
   "title": "Rotating House — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2023/8/12/rotating-house",
@@ -5658,6 +5991,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2023/8/12/rotating-house",
+   "https://www.youtube.com/watch?v=gisdyTBMNyQ",
    "/links/2023/11/12/bishop-castle",
    "/links/2023/7/18/what-actually-is-a-carpenter"
   ]
@@ -5665,6 +5999,10 @@
  "/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art": {
   "status": 200,
   "final": "/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art",
+  "embeds": [
+   "https://www.youtube.com/watch?v=cBCH28RafaU"
+  ],
+  "backgrounds": [],
   "title": "Eyevan Tumbleweed Sculptures - Found Natural Object Art — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art",
@@ -5689,6 +6027,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art",
+   "https://www.youtube.com/watch?v=cBCH28RafaU",
    "/links/2024/5/16/miniature-boat-builder",
    "/links/2023/11/12/bishop-castle"
   ]
@@ -5696,6 +6035,10 @@
  "/links/2024/5/16/miniature-boat-builder": {
   "status": 200,
   "final": "/links/2024/5/16/miniature-boat-builder",
+  "embeds": [
+   "https://www.youtube.com/watch?v=u9x28t5SxD8"
+  ],
+  "backgrounds": [],
   "title": "Miniature Boat Builder — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2024/5/16/miniature-boat-builder",
@@ -5720,6 +6063,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2024/5/16/miniature-boat-builder",
+   "https://www.youtube.com/watch?v=u9x28t5SxD8",
    "/links/2024/8/22/bear-building",
    "/links/2024/2/4/eyevan-tumbleweed-sculptures-found-natural-object-art"
   ]
@@ -5727,6 +6071,10 @@
  "/links/2024/8/22/bear-building": {
   "status": 200,
   "final": "/links/2024/8/22/bear-building",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ffdASjhRly4"
+  ],
+  "backgrounds": [],
   "title": "Bear Building — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2024/8/22/bear-building",
@@ -5751,6 +6099,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2024/8/22/bear-building",
+   "https://www.youtube.com/watch?v=ffdASjhRly4",
    "/links/2025/9/11/viking-loft-project-plans",
    "/links/2024/5/16/miniature-boat-builder"
   ]
@@ -5758,6 +6107,8 @@
  "/links/2025/9/11/viking-loft-project-plans": {
   "status": 200,
   "final": "/links/2025/9/11/viking-loft-project-plans",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Viking Loft Project Plans — TRUFABRICATOR CONSTRUCTION",
   "description": "  Viking Loft – Fall of 2026: WILD DETAILS    Recommendations and Costs for a 28×48 Structure   These sustainability measures, food systems, and long-term enhancements transform the Viking Loft from a mere residence into a self-sustaining homestead and ceremonial hall. The greenhouse ensures year-round nourishment, the chicken coop provides steady protein and fertilizer, and the integration of renewable energy, resilient materials, and permaculture systems guarantees durability and independence. Each element—structural, cultural, ecological, and communal—reinforces the whole, creating a living longhouse that embodies sovereignty, resilience, and sacred continuity for generations to come.  ​  ​ ",
   "canonical": "https://www.trufabricator.com/links/2025/9/11/viking-loft-project-plans",
@@ -5788,6 +6139,8 @@
  "/links/2026/3/27/the-hiring-labyrinth-navigating-algorithms-fraud-and-exploitation-in-todays-job-market-galion-press": {
   "status": 200,
   "final": "/links/2026/3/27/the-hiring-labyrinth-navigating-algorithms-fraud-and-exploitation-in-todays-job-market-galion-press",
+  "embeds": [],
+  "backgrounds": [],
   "title": "The Hiring Labyrinth: Navigating Algorithms, Fraud, and Exploitation in Today's Job Market /// Galion Press — TRUFABRICATOR CONSTRUCTION",
   "description": " The modern employment landscape has undergone a profound transformation, morphing into an algorithmic labyrinth that threatens the fundamental dynamics of labor markets and human dignity in the workplace. What began as a promising digital revolution in hiring practices has evolved into a sophisticated system of technological oppression, where platforms initially designed to connect talent with opportunity now serve primarily as data harvesting operations and attention merchants, as documented in Zuboff's seminal work on surveillance capitalism [1].  ",
   "canonical": "https://www.trufabricator.com/links/2026/3/27/the-hiring-labyrinth-navigating-algorithms-fraud-and-exploitation-in-todays-job-market-galion-press",
@@ -5821,7 +6174,7 @@
    "https://en.wikipedia.org/wiki/Brigida_v._FAA",
    "https://www.cambridge.org/core/books/abs/trust-revolution/collapse-of-trust/349FA287D7142178CC6E1D9F43AFFA61",
    "https://www.agc.org/news/2024/08/28/new-survey-shows-how-nations-failure-invest-construction-education-training-programs-makes-it-hard",
-   "https://app.leg.wa.gov/RCW/default.aspx",
+   "https://app.leg.wa.gov/RCW/default.aspx?cite=19.31.190",
    "/links/custom-deck-building-wa-simpson-design-transparent-pricing",
    "/links/custom-shed-project-kent-wa"
   ]
@@ -5829,6 +6182,8 @@
  "/links/2026/4/25/table-saw-accident-remake": {
   "status": 200,
   "final": "/links/2026/4/25/table-saw-accident-remake",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Table Saw Accident Reenactment — TRUFABRICATOR CONSTRUCTION",
   "description": " The hackiest table saw injury reenactment ever.  ",
   "canonical": "https://www.trufabricator.com/links/2026/4/25/table-saw-accident-remake",
@@ -5860,6 +6215,8 @@
  "/links/2026/5/11/mjstrnet-the-tower-of-lake-mjsa-voll-arkitekter": {
   "status": 200,
   "final": "/links/2026/5/11/mjstrnet-the-tower-of-lake-mjsa-voll-arkitekter",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Mjøstårnet The Tower of Lake Mjøsa / Voll Arkitekter — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/2026/5/11/mjstrnet-the-tower-of-lake-mjsa-voll-arkitekter",
@@ -5911,6 +6268,8 @@
  "/links/2026/7/30/matching-the-bid-to-the-company": {
   "status": 200,
   "final": "/links/2026/7/30/matching-the-bid-to-the-company",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Construction Bidding Workflow — TRUFABRICATOR CONSTRUCTION",
   "description": " Learn a practical and AI-assisted bidding workflow for small construction companies. Screen opportunities faster, reduce risk, and match projects to your company's strengths. ",
   "canonical": "https://www.trufabricator.com/links/2026/7/30/matching-the-bid-to-the-company",
@@ -5944,6 +6303,8 @@
  "/links/ai-for-framing-company": {
   "status": 200,
   "final": "/links/ai-for-framing-company",
+  "embeds": [],
+  "backgrounds": [],
   "title": "AI for Framing Companies | Boost Speed, Accuracy, and Field Performance — TRUFABRICATOR CONSTRUCTION",
   "description": "Artificial intelligence is transforming framing companies by enhancing speed, communication, and decision-making. Learn how AI integrates with real-world construction workflows to improve efficiency, accuracy, and jobsite performance.",
   "canonical": "https://www.trufabricator.com/links/ai-for-framing-company",
@@ -5974,6 +6335,8 @@
  "/links/category/carpentry": {
   "status": 200,
   "final": "/links/category/carpentry",
+  "embeds": [],
+  "backgrounds": [],
   "title": "carpentry — Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/category/carpentry",
@@ -6015,6 +6378,8 @@
  "/links/category/framing": {
   "status": 200,
   "final": "/links/category/framing",
+  "embeds": [],
+  "backgrounds": [],
   "title": "framing — Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/category/framing",
@@ -6056,6 +6421,8 @@
  "/links/custom-deck-building-wa-simpson-design-transparent-pricing": {
   "status": 200,
   "final": "/links/custom-deck-building-wa-simpson-design-transparent-pricing",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Custom Deck Building WA | Simpson Design + Transparent Pricing — TRUFABRICATOR CONSTRUCTION",
   "description": "See how Trufabricator Construction designs and builds decks using advanced Simpson software with full material take-offs, precise hardware specs, and transparent pricing from start to finish.",
   "canonical": "https://www.trufabricator.com/links/custom-deck-building-wa-simpson-design-transparent-pricing",
@@ -6179,7 +6546,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 16,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -6202,6 +6578,8 @@
  "/links/custom-shed-project-kent-wa": {
   "status": 200,
   "final": "/links/custom-shed-project-kent-wa",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Custom Shed Design and Build in Kent WA | Project Planning Guide — TRUFABRICATOR CONSTRUCTION",
   "description": "Custom shed design and construction in Kent, South King, and Pierce County. Detailed look at layout, materials, and project planning for durable, code-compliant builds.",
   "canonical": "https://www.trufabricator.com/links/custom-shed-project-kent-wa",
@@ -6240,6 +6618,8 @@
  "/links/personal-tools-construction-maintenance": {
   "status": 200,
   "final": "/links/personal-tools-construction-maintenance",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Why Personal Tools Matter in Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Personal tools improve efficiency, preparedness, precision, and accountability in construction and building maintenance. Learn why an experienced worker’s tool system matters.",
   "canonical": "https://www.trufabricator.com/links/personal-tools-construction-maintenance",
@@ -6270,6 +6650,8 @@
  "/links/structural-steel-beam-installation-residential-wa": {
   "status": 200,
   "final": "/links/structural-steel-beam-installation-residential-wa",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Structural Steel Beam Installation WA | Residential Remodel Framing & Beam Setting  — TRUFABRICATOR CONSTRUCTION",
   "description": "Two-person structural steel beam installation using telehandler, pump jacks, and precision sequencing. Custom beams set to plan in a residential remodel. Trufabricator Construction delivers controlled, code-compliant structural framing across Washington.",
   "canonical": "https://www.trufabricator.com/links/structural-steel-beam-installation-residential-wa",
@@ -6477,7 +6859,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 28,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -6497,6 +6888,8 @@
  "/links/tag/design": {
   "status": 200,
   "final": "/links/tag/design",
+  "embeds": [],
+  "backgrounds": [],
   "title": "design — Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/tag/design",
@@ -6539,6 +6932,8 @@
  "/links/tag/project+management": {
   "status": 200,
   "final": "/links/tag/project+management",
+  "embeds": [],
+  "backgrounds": [],
   "title": "project management — Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/tag/project+management",
@@ -6581,6 +6976,8 @@
  "/links/tag/shed": {
   "status": 200,
   "final": "/links/tag/shed",
+  "embeds": [],
+  "backgrounds": [],
   "title": "shed — Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "",
   "canonical": "https://www.trufabricator.com/links/tag/shed",
@@ -6623,6 +7020,8 @@
  "/links?offset=1601851595713": {
   "status": 200,
   "final": "/links?offset=1601851595713",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6651,6 +7050,10 @@
  "/links?offset=1601851604676": {
   "status": 200,
   "final": "/links?offset=1601851604676",
+  "embeds": [
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6675,6 +7078,7 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601851595713",
    "/links?offset=1601851604676"
   ]
@@ -6682,6 +7086,10 @@
  "/links?offset=1601852172473": {
   "status": 200,
   "final": "/links?offset=1601852172473",
+  "embeds": [
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6707,6 +7115,7 @@
    "/contact-1",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601851604676",
    "/links?offset=1601852172473"
   ]
@@ -6714,6 +7123,11 @@
  "/links?offset=1601852661756": {
   "status": 200,
   "final": "/links?offset=1601852661756",
+  "embeds": [
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6738,8 +7152,10 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601852172473",
    "/links?offset=1601852661756"
   ]
@@ -6747,6 +7163,12 @@
  "/links?offset=1601853120142": {
   "status": 200,
   "final": "/links?offset=1601853120142",
+  "embeds": [
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6771,9 +7193,12 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601852661756",
    "/links?offset=1601853120142"
   ]
@@ -6781,6 +7206,13 @@
  "/links?offset=1601853468728": {
   "status": 200,
   "final": "/links?offset=1601853468728",
+  "embeds": [
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6805,10 +7237,14 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601853120142",
    "/links?offset=1601853468728"
   ]
@@ -6816,6 +7252,14 @@
  "/links?offset=1601853538339": {
   "status": 200,
   "final": "/links?offset=1601853538339",
+  "embeds": [
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6840,11 +7284,16 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601853468728",
    "/links?offset=1601853538339"
   ]
@@ -6852,6 +7301,15 @@
  "/links?offset=1601853870235": {
   "status": 200,
   "final": "/links?offset=1601853870235",
+  "embeds": [
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6876,12 +7334,18 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601853538339",
    "/links?offset=1601853870235"
   ]
@@ -6889,6 +7353,15 @@
  "/links?offset=1602267000339": {
   "status": 200,
   "final": "/links?offset=1602267000339",
+  "embeds": [
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -6991,12 +7464,18 @@
    "/contact-1",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1601853870235",
    "/links?offset=1602267000339"
   ]
@@ -7004,6 +7483,16 @@
  "/links?offset=1602361945445": {
   "status": 200,
   "final": "/links?offset=1602361945445",
+  "embeds": [
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7105,14 +7594,21 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602267000339",
    "/links?offset=1602361945445"
   ]
@@ -7120,6 +7616,16 @@
  "/links?offset=1602392755211": {
   "status": 200,
   "final": "/links?offset=1602392755211",
+  "embeds": [
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7222,14 +7728,21 @@
    "/contact-1",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602361945445",
    "/links?offset=1602392755211"
   ]
@@ -7237,6 +7750,17 @@
  "/links?offset=1602437941564": {
   "status": 200,
   "final": "/links?offset=1602437941564",
+  "embeds": [
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7338,16 +7862,24 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602392755211",
    "/links?offset=1602437941564"
   ]
@@ -7355,6 +7887,18 @@
  "/links?offset=1602438170648": {
   "status": 200,
   "final": "/links?offset=1602438170648",
+  "embeds": [
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7456,17 +8000,26 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602437941564",
    "/links?offset=1602438170648"
   ]
@@ -7474,6 +8027,19 @@
  "/links?offset=1602438437189": {
   "status": 200,
   "final": "/links?offset=1602438437189",
+  "embeds": [
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7575,18 +8141,28 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602438170648",
    "/links?offset=1602438437189"
   ]
@@ -7594,6 +8170,20 @@
  "/links?offset=1602441034243": {
   "status": 200,
   "final": "/links?offset=1602441034243",
+  "embeds": [
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7695,19 +8285,30 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602438437189",
    "/links?offset=1602441034243"
   ]
@@ -7715,6 +8316,21 @@
  "/links?offset=1602441150819": {
   "status": 200,
   "final": "/links?offset=1602441150819",
+  "embeds": [
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7816,20 +8432,32 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602441034243",
    "/links?offset=1602441150819"
   ]
@@ -7837,6 +8465,21 @@
  "/links?offset=1602441824949": {
   "status": 200,
   "final": "/links?offset=1602441824949",
+  "embeds": [
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -7940,20 +8583,32 @@
    "/contact-1",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602441150819",
    "/links?offset=1602441824949"
   ]
@@ -7961,6 +8616,22 @@
  "/links?offset=1604945095773": {
   "status": 200,
   "final": "/links?offset=1604945095773",
+  "embeds": [
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8063,22 +8734,35 @@
    "/reviews-1",
    "/contact-1",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1602441824949",
    "/links?offset=1604945095773"
   ]
@@ -8086,6 +8770,22 @@
  "/links?offset=1604973020219": {
   "status": 200,
   "final": "/links?offset=1604973020219",
+  "embeds": [
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8189,22 +8889,35 @@
    "/contact-1",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1604945095773",
    "/links?offset=1604973020219"
   ]
@@ -8212,6 +8925,23 @@
  "/links?offset=1604973757529": {
   "status": 200,
   "final": "/links?offset=1604973757529",
+  "embeds": [
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8313,25 +9043,39 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1604973020219",
    "/links?offset=1604973757529"
   ]
@@ -8339,6 +9083,24 @@
  "/links?offset=1605219364831": {
   "status": 200,
   "final": "/links?offset=1605219364831",
+  "embeds": [
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8440,26 +9202,41 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links/2020/10/4/zyt6ny1cz37lb4xzk8k15o899n7idt",
+   "https://www.youtube.com/watch?v=Fd8CLQmemJI",
    "/links?offset=1604973757529",
    "/links?offset=1605219364831"
   ]
@@ -8467,6 +9244,24 @@
  "/links?offset=1605220136498": {
   "status": 200,
   "final": "/links?offset=1605220136498",
+  "embeds": [
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8568,25 +9363,40 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links/2020/9/27/8gnmouulbnmf0e2lvh4t9i73wly771",
    "/links?offset=1605219364831",
    "/links?offset=1601851604676",
@@ -8596,6 +9406,25 @@
  "/links?offset=1605220391142": {
   "status": 200,
   "final": "/links?offset=1605220391142",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8697,26 +9526,42 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links/2020/10/4/snap-plate-detail",
+   "https://www.youtube.com/watch?v=V6RDs-cPhFM",
    "/links?offset=1605220136498",
    "/links?offset=1601852172473",
    "/links?offset=1605220391142"
@@ -8725,6 +9570,25 @@
  "/links?offset=1605220530890": {
   "status": 200,
   "final": "/links?offset=1605220530890",
+  "embeds": [
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8826,26 +9690,42 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links/2020/10/4/colinfurze-youtube-punk-rock-genius-engineer",
+   "https://www.youtube.com/watch?v=JEoqrjFX1yI",
    "/links?offset=1605220391142",
    "/links?offset=1601852661756",
    "/links?offset=1605220530890"
@@ -8854,6 +9734,25 @@
  "/links?offset=1605223209607": {
   "status": 200,
   "final": "/links?offset=1605223209607",
+  "embeds": [
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -8955,26 +9854,42 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links/2020/10/4/jungle-survival-builds-underground-tunnel-swimming-pool-around-underground-mansion",
+   "https://www.youtube.com/watch?v=IJMu0JZF7s8",
    "/links?offset=1605220530890",
    "/links?offset=1601853120142",
    "/links?offset=1605223209607"
@@ -8983,6 +9898,25 @@
  "/links?offset=1611362980025": {
   "status": 200,
   "final": "/links?offset=1611362980025",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9084,26 +10018,42 @@
    "/links",
    "/reviews-1",
    "/contact-1",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links/2020/10/4/joshua-smith-brings-miniature-inner-city-buildings-to-life",
+   "https://www.youtube.com/watch?v=zh8nzsMQrvc",
    "/links?offset=1605223209607",
    "/links?offset=1601853468728",
    "/links?offset=1611362980025"
@@ -9112,6 +10062,24 @@
  "/links?offset=1616957768146": {
   "status": 200,
   "final": "/links?offset=1616957768146",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9257,7 +10225,16 @@
     ]
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -9270,25 +10247,40 @@
    "/reviews-1",
    "/contact-1",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links/2020/10/4/insane-matchstick-art",
+   "https://www.youtube.com/watch?v=HyuE1XnYO0I",
    "/links?offset=1611362980025",
    "/links?offset=1601853538339",
    "/links?offset=1616957768146"
@@ -9297,6 +10289,23 @@
  "/links?offset=1666464636093": {
   "status": 200,
   "final": "/links?offset=1666464636093",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9442,7 +10451,16 @@
     ]
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -9456,23 +10474,37 @@
    "/contact-1",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links/2020/10/4/take-a-peek-at-some-of-the-mass-timber-projects-available-today-via-structurecraft-super-cool-new-construction-methods",
    "/links?offset=1616957768146",
    "/links?offset=1601853870235",
@@ -9482,6 +10514,23 @@
  "/links?offset=1666504398212": {
   "status": 200,
   "final": "/links?offset=1666504398212",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9551,7 +10600,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -9566,23 +10624,37 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links/2020/10/11/things-can-always-go-south",
+   "https://www.youtube.com/watch?v=yhdB6gqx__o",
    "/links?offset=1666464636093",
    "/links?offset=1602267000339",
    "/links?offset=1666504398212"
@@ -9591,6 +10663,22 @@
  "/links?offset=1666505456106": {
   "status": 200,
   "final": "/links?offset=1666505456106",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9660,7 +10748,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -9676,21 +10773,34 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links/2020/10/10/fmqzin7ulw1qxa40uohk4jq09cifia",
    "/links?offset=1666504398212",
    "/links?offset=1602361945445",
@@ -9700,6 +10810,22 @@
  "/links?offset=1666750463439": {
   "status": 200,
   "final": "/links?offset=1666750463439",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9769,7 +10895,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -9786,21 +10921,34 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links/2020/10/10/nathie-kazkoff-woodworking-and-design",
+   "https://www.youtube.com/watch?v=J9bxy-lKgcA",
    "/links?offset=1666505456106",
    "/links?offset=1602392755211",
    "/links?offset=1666750463439"
@@ -9809,6 +10957,21 @@
  "/links?offset=1666923448434": {
   "status": 200,
   "final": "/links?offset=1666923448434",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9878,7 +11041,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -9896,20 +11068,32 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links/2020/10/11/frank-lloyd-wright",
+   "https://www.youtube.com/watch?v=1O7ax1KhJNM",
    "/links?offset=1666750463439",
    "/links?offset=1602437941564",
    "/links?offset=1666923448434"
@@ -9918,6 +11102,20 @@
  "/links?offset=1666924607361": {
   "status": 200,
   "final": "/links?offset=1666924607361",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -9987,7 +11185,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10006,19 +11213,30 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links/2020/10/11/tadao-ando-concrete-architect",
+   "https://www.youtube.com/watch?v=iwuEgjVQir8",
    "/links?offset=1666923448434",
    "/links?offset=1602438170648",
    "/links?offset=1666924607361"
@@ -10027,6 +11245,19 @@
  "/links?offset=1668279073411": {
   "status": 200,
   "final": "/links?offset=1668279073411",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
+   "https://vimeo.com/81469450"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -10096,7 +11327,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10116,18 +11356,28 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links/2020/10/11/builders-of-the-pacific-coast",
+   "https://vimeo.com/81469450",
    "/links?offset=1666924607361",
    "/links?offset=1602438437189",
    "/links?offset=1668279073411"
@@ -10136,6 +11386,18 @@
  "/links?offset=1668562045121": {
   "status": 200,
   "final": "/links?offset=1668562045121",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -10221,7 +11483,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10243,17 +11514,26 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links/2020/10/11/fire-burnt-wood-finishing",
+   "https://www.youtube.com/watch?v=6fsrLOgl69U",
    "/links?offset=1668279073411",
    "/links?offset=1602441034243",
    "/links?offset=1668562045121"
@@ -10262,6 +11542,17 @@
  "/links?offset=1668564252444": {
   "status": 200,
   "final": "/links?offset=1668564252444",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -10347,7 +11638,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10370,15 +11670,23 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links/2020/10/11/lichdenberg-machine-lighting-burnt-wood-design",
    "/links?offset=1668562045121",
    "/links?offset=1602441150819",
@@ -10388,6 +11696,17 @@
  "/links?offset=1668565317495": {
   "status": 200,
   "final": "/links?offset=1668565317495",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -10473,7 +11792,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10497,15 +11825,23 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links/2020/10/11/wranglerstar",
+   "https://www.youtube.com/watch?v=mvnQFaDPS7M",
    "/links?offset=1668564252444",
    "/links?offset=1602441824949",
    "/links?offset=1668565317495"
@@ -10514,6 +11850,16 @@
  "/links?offset=1668566376993": {
   "status": 200,
   "final": "/links?offset=1668566376993",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -10647,7 +11993,24 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 7,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10673,12 +12036,19 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links/2020/11/9/cok7jaewr29dedljcz9oyztii4poq0",
    "/links?offset=1668565317495",
@@ -10689,6 +12059,16 @@
  "/links?offset=1668567099459": {
   "status": 200,
   "final": "/links?offset=1668567099459",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -10850,7 +12230,32 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-2\n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 4,
+    "columns": 2,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 7,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -10878,12 +12283,19 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
+   "https://www.youtube.com/watch?v=7GiC8NTZ6sE",
    "/links/2020/11/9/wooden-piano",
    "/links?offset=1668566376993",
    "/links?offset=1604973020219",
@@ -10893,6 +12305,15 @@
  "/links?offset=1668571280719": {
   "status": 200,
   "final": "/links?offset=1668571280719",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -11054,7 +12475,32 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-2\n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 4,
+    "columns": 2,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 7,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -11083,11 +12529,17 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
+   "https://www.youtube.com/watch?v=fvwwYeDVAqk",
    "/links/2020/11/9/vc6juhgj79qj2y6xqwz89un2ooger3",
    "/links?offset=1668567099459",
    "/links?offset=1604973757529",
@@ -11097,6 +12549,14 @@
  "/links?offset=1668571844652": {
   "status": 200,
   "final": "/links?offset=1668571844652",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -11258,7 +12718,32 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-2\n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 4,
+    "columns": 2,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 7,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -11288,10 +12773,15 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
+   "https://www.youtube.com/watch?v=-ZA5f241cV8",
    "/links/2020/11/12/smith-mansion-in-wyoming",
    "/links?offset=1668571280719",
    "/links?offset=1605219364831",
@@ -11301,6 +12791,13 @@
  "/links?offset=1669440147692": {
   "status": 200,
   "final": "/links?offset=1669440147692",
+  "embeds": [
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w"
+  ],
+  "backgrounds": [],
   "title": "Construction Blog & Field Notes | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Insights, field documentation, structural builds, project notes, and construction perspectives from Trufabricator Construction in Washington State.",
   "canonical": "https://www.trufabricator.com/links",
@@ -11462,7 +12959,32 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-2\n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 4,
+    "columns": 2,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  \n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 7,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   },
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-stacked\n  \n  \n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 8,
+    "columns": null,
+    "lightbox": false,
+    "design": "stacked",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -11493,9 +13015,13 @@
    "/links/2022/10/22/concrete-tilt-up-construction-time-laps",
    "/links/2021/3/28/screw-class",
    "/links/2021/1/22/wood-art",
+   "https://www.youtube.com/watch?v=ijo2omL7GDA",
    "/links/2020/11/12/xiang-duans-mind-blowing-wooden-sculptures",
+   "https://www.youtube.com/watch?v=YGLnB5kWXMc",
    "/links/2020/11/12/geometric-design-magnifico-de-islamic-tiles",
+   "https://www.youtube.com/watch?v=XSKbgbEcjNs",
    "/links/2020/11/12/skate-park-in-abandon-church",
+   "https://www.youtube.com/watch?v=ZnNwpmdWm1w",
    "/links/2020/11/12/gaudis-house",
    "/links?offset=1668571844652",
    "/links?offset=1605220136498",
@@ -11505,6 +13031,8 @@
  "/magazine-1": {
   "status": 200,
   "final": "/magazine-1",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Trufabricator Magazine | Construction & Woodworking Photo Zine — TRUFABRICATOR CONSTRUCTION",
   "description": "A visual magazine series documenting construction environments, structural builds, and creative woodworking through large-format photography and curated field narratives.",
   "canonical": "https://www.trufabricator.com/magazine-1",
@@ -11727,6 +13255,8 @@
  "/project-planning": {
   "status": 200,
   "final": "/project-planning",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Preconstruction Planning & Project Coordination | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Preconstruction planning, framing scope review, sequencing analysis, project coordination, and construction documentation support for remodels, additions, DADUs, and engineered residential framing projects in Washington State.",
   "canonical": "https://www.trufabricator.com/project-planning",
@@ -11787,6 +13317,8 @@
  "/residential": {
   "status": 200,
   "final": "/residential",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Residential Carpentry Contractor in Kent WA | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Washington State–licensed contractor providing residential framing, decks, garages, additions, remodel carpentry, and structural repairs throughout Kent and South King County.",
   "canonical": "https://www.trufabricator.com/residential",
@@ -12386,7 +13918,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 84,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
@@ -12409,6 +13950,8 @@
  "/reviews-1": {
   "status": 200,
   "final": "/reviews-1",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Customer Reviews | Trufabricator Construction | Kent WA Carpenter — TRUFABRICATOR CONSTRUCTION",
   "description": "Read customer reviews for Trufabricator Construction. See verified feedback on professionalism, communication, punctuality, cleanliness, and quality workmanship from past clients.",
   "canonical": "https://www.trufabricator.com/reviews-1",
@@ -12448,7 +13991,7 @@
    "/links",
    "/reviews-1",
    "/contact-1",
-   "https://www.amazon.com/localservices/ya/sellerprofile",
+   "https://www.amazon.com/localservices/ya/sellerprofile?sellerID=A3LMVRHTFBUG9M",
    "https://brice-frillici-hcxr.squarespace.com/garage-building",
    "https://brice-frillici-hcxr.squarespace.com/deck-build-plans",
    "https://brice-frillici-hcxr.squarespace.com/custom-structures",
@@ -12461,6 +14004,8 @@
  "/tilt-up": {
   "status": 200,
   "final": "/tilt-up",
+  "embeds": [],
+  "backgrounds": [],
   "title": "Tilt-Up Construction Support in King County WA | Trufabricator Construction — TRUFABRICATOR CONSTRUCTION",
   "description": "Specialty contractor providing structural carpentry and framing support for tilt-up concrete projects, warehouse builds, and commercial construction environments in Washington State.",
   "canonical": "https://www.trufabricator.com/tilt-up",
@@ -12808,7 +14353,16 @@
     "srcset": []
    }
   ],
-  "galleries": [],
+  "galleries": [
+   {
+    "type": "\n  sqs-gallery-container\n  sqs-gallery-block-grid\n  sqs-gallery-aspect-ratio-square\n  sqs-gallery-thumbnails-per-row-4\n  \n  \n\n  \n    \n    \n  \n  sqs-gallery-block-show-meta\n  \n  \n\n  \n  \n\n  \n  block-animation-none\n  clear",
+    "count": 48,
+    "columns": 4,
+    "lightbox": false,
+    "design": "grid",
+    "captions": []
+   }
+  ],
   "links": [
    "/",
    "/framing",
