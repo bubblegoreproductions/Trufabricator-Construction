@@ -7,12 +7,12 @@ on:
       - 'migration/acquire.mjs'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   acquire:
     if: github.ref == 'refs/heads/v2-squarespace'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
         with:
@@ -20,4 +20,28 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version-file: .nvmrc
-      - run: node migration/acquire.mjs
+      - run: npm ci
+      - name: Read public pages
+        run: node migration/acquire.mjs pages
+      - name: Commit only public content records
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/capture/{pages,structure}.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Capture public page structure and presentation metadata [skip netlify]'
+            git -c credential.helper='!gh auth git-credential' push origin HEAD:v2-squarespace
+          fi
+      - name: Inspect public image files on temporary storage
+        run: node migration/acquire.mjs images
+      - name: Commit only public retrieval metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add docs/capture/retrieval.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record public image measurements, checksums and gaps [skip netlify]'
+            git -c credential.helper='!gh auth git-credential' push origin HEAD:v2-squarespace
+          fi
