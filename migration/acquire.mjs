@@ -45,7 +45,8 @@ function absolute(value,base){
   const u=new URL(value,base);
   if(!value||u.username||u.password||!['https:','http:','mailto:','tel:'].includes(u.protocol))return;
   if(['www.trufabricator.com','trufabricator.com'].includes(u.hostname))return u.pathname+(u.searchParams.has('offset')?'?offset='+encodeURIComponent(u.searchParams.get('offset')):'')+u.hash;
-  if(u.search && !['www.youtube.com','youtu.be'].includes(u.hostname))u.search='';
+  const preserve={'secure.lni.wa.gov':['contractor','ubi','lic','license','contractorlicense','licenseNumber','contractorLicense','SAWType','type','License','contractorLicenseNumber','id'],'app.leg.wa.gov':['cite'],'www.amazon.com':['seller','sellerId'],'www.youtube.com':['v'],'youtu.be':['t']};
+  for(const key of [...u.searchParams.keys()])if(!preserve[u.hostname]?.some(k=>k.toLowerCase()===key.toLowerCase()))u.searchParams.delete(key);
   return u.href;
  }catch{return}
 }
@@ -63,12 +64,27 @@ function extract(bytes,url){
   const record={source:byUrl.get(src)||src,alt:n.attr('alt')||'',size:n.attr('data-image-dimensions'),point:n.attr('data-image-focal-point'),thumb:photo(n.attr('data-thumb-url')),srcset:(n.attr('srcset')||'').split(',').map(v=>photo(v.trim().split(' ')[0])).filter(Boolean)};
   n.attr('data-photo-index',String(inventory.push(record)-1));
  });
- const meta={title:$('title').first().text(),description:$('meta[name=description]').attr('content'),canonical:$('link[rel=canonical]').attr('href'),schema:$('script[type="application/ld+json"]').length,
+ const embeds=[];
+ const collect=(n,raw)=>{
+  const youtube=raw.match(/(?:youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([\w-]{11})/i);
+  const vimeo=raw.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  const href=youtube?'https://www.youtube.com/watch?v='+youtube[1]:vimeo?'https://vimeo.com/'+vimeo[1]:undefined;
+  if(href && !embeds.includes(href)){
+    embeds.push(href);
+    const a=$('<a class="video-source"></a>').attr('href',href).text(youtube?'View video on YouTube':'View video on Vimeo');
+    n.before(a);
+  }
+ };
+ $('iframe,[data-html],[data-provider-name],[data-url],.sqs-video-wrapper').each((_,el)=>{
+   const n=$(el);
+   collect(n,[n.attr('src'),n.attr('data-html'),n.attr('data-url'),n.attr('data-video-url')].join(' '));
+ });
+ const meta={embeds,backgrounds:$('[style*="background"]').map((_,el)=>photo(($(el).attr('style')||'').match(/url\(['"]?([^'")]+)/)?.[1])).get(),title:$('title').first().text(),description:$('meta[name=description]').attr('content'),canonical:$('link[rel=canonical]').attr('href'),schema:$('script[type="application/ld+json"]').length,
  styles:$('link[rel=stylesheet]').map((_,el)=>absolute($(el).attr('href'),url)).get(),
  body:$('body').attr('class'),images:inventory,
- galleries:$('.sqs-gallery-block').map((_,el)=>{
+ galleries:$('.sqs-gallery-container').map((_,el)=>{
   const n=$(el);let cfg={};try{cfg=JSON.parse(n.attr('data-block-json'))}catch{}
-  return {type:n.attr('class'), count:n.find('img').length, columns:cfg.thumbnailsPerRow,lightbox:cfg.lightbox,aspectRatio:cfg.aspectRatio,design:cfg.design}
+  return {type:n.attr('class'), count:n.find('img').length, columns:Number(n.attr('class').match(/thumbnails-per-row-(\d+)/)?.[1])||null,lightbox:n.find('.js-gallery-lightbox-opener').length>0,aspectRatio:cfg.aspectRatio,design:n.hasClass('sqs-gallery-block-stacked')?'stacked':'grid',captions:n.find('.image-slide-title,.image-slide-description,.slide-caption').map((_,e)=>$(e).text().trim()).get()}
  }).get(),
  links:[...new Set($('a[href]').map((_,el)=>absolute($(el).attr('href'),url)).get())]};
  // Capture inert public document structure. Keep raw markup, scripts, embedded

@@ -22,20 +22,24 @@ jobs:
       - run: npm ci
       - name: Read public pages
         run: node migration/acquire.mjs pages
+      - name: Check known public outbound destinations
+        run: node migration/links.mjs
       - name: Commit only public content records
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/capture/{pages,structure}.json
+          git add docs/capture/{pages,structure,outbound}.json
           if ! git diff --cached --quiet; then
             git commit -m 'Capture public page structure and presentation metadata [skip netlify]'
             git -c credential.helper='!gh auth git-credential' push origin HEAD:v2-squarespace
           fi
       - name: Inspect public image files on temporary storage
+        if: github.event_name == 'workflow_dispatch'
         run: node migration/acquire.mjs images
       - name: Commit only public retrieval metadata
+        if: github.event_name == 'workflow_dispatch'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
