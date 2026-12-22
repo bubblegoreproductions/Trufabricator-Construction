@@ -16,37 +16,33 @@ photograph or illustration requires explicit approval.
 | --- | --- |
 | V1.0 | Preserve the experimental Codex design at the existing tag. |
 | V2.0 | Reproduce the supplied Squarespace site faithfully. |
-| V2.1 | Simplify excessive text. |
-| V2.2 | Refine navigation and visual hierarchy. |
-| V2.3 | Add verified credentials and authorized certification badges. |
-| V2.4 | Introduce the owner’s photographic opening reel. |
-| V3.0 | Consider the marketing agent and advanced functionality. |
+| V2.1 | Simplify repetition while retaining service-specific search content. |
+| V2.2 | Refine navigation and visual hierarchy. Lead with framing and rough carpentry for GCs, primes and small public works. Keep homeowners visible with Send Plans or Scope and Request a Quote. |
+| V2.3 | Verify registration, insurance, award class, service area and logo rules before publishing credentials. |
+| V2.4 | Introduce the optional 30-second photographic reel with poster, captions and direct service access. |
+| V3.0 | Test one internal marketing recommendation manually. Read-only data and schedules require approval. No autonomous publishing. Defer avatars, estimating and Contractor Systems. Keep SEKDEK and Argus separate. |
 
 Later milestones are a roadmap. Review the baseline before borrowing selected
 V1 features or beginning later changes.
 
-### V2.0 baseline review pending
+### V2.0 acquisition in progress
 
-The owner supplied `Trufabricator-Squarespace-Baseline.zip`. Its contents have
-not yet been inspected in this workspace. These are the reported counts to
-reconcile, not a completed audit.
+Continue on [v2-squarespace](https://github.com/bubblegoreproductions/Trufabricator-Construction/tree/v2-squarespace).
+Use [the public website](https://www.trufabricator.com/) and its public Squarespace
+image sources directly. The December 20 inventories are comparison records.
+The prior archive is an independent backup only. No transfer or manual upload is needed.
 
-| Check | Expected |
-| --- | ---: |
-| Page and archive views | 90 |
-| Distinct image files | 676 |
-| Image placements, including reuse | 713 |
-| Gallery instances | 20 |
+The reference contains 91 URL spellings for 90 views, 676 source images,
+713 placements and 20 galleries with 665 placements. Test both spellings of
+the roofing article and preserve all pagination offsets. Reconcile against
+current content. Record navigation, typography, layout, focal points, captions,
+links, embeds and gallery behavior. Do not transfer tracking, credentials,
+private metadata or live customer submissions.
 
-1. Preserve the ZIP outside the public checkout. Inspect and extract a working
-   copy, then open its root `index.html` locally. Compare desktop and phone views.
-2. Record each route, local asset, placement and ordered gallery membership.
-   Test gallery controls, links and navigation. Check typography and spacing.
-   Record missing originals, font permissions, video embeds and dependencies
-   on Squarespace. Keep live forms and third-party submissions disabled.
-3. Use only approved web assets in the development build. Keep the existing
-   deployment safeguards and verify both noindex directives. Record actual
-   coverage, differences and outstanding issues before calling the build V2.0.
+Keep V2 work off the main deployment until the reproduction passes review for
+significant differences. Test at 1440, 1280, 1024, 768, 390 and 375 pixels.
+Keep the current main history and V1 tag intact. Do not start later milestones
+until Brice reviews V2.0.
 
 ## Run and check
 
